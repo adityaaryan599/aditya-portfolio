@@ -6,11 +6,11 @@ export const siteConfig = {
   college: 'Government Engineering College, Khagaria',
   session: '2025—2029',
   profileImage: '/aditya.png',
-  email: '',
+  email: 'adityaaryan3443@gmail.com',
   socials: {
-    linkedin: '#',
-    github: '#',
-    instagram: '#',
+    linkedin: 'https://www.linkedin.com/in/aditya-prasad-017587375?utm_source=share_via&utm_content=profile&utm_medium=member_android',
+    github: 'https://github.com/adityaaryan599',
+    instagram: 'https://www.instagram.com/adityaaryan599',
   },
 };
 
