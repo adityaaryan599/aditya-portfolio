@@ -8,7 +8,8 @@ export const siteConfig = {
   profileImage: '/aditya.png',
   email: 'adityaaryan3443@gmail.com',
   socials: {
-    linkedin: 'https://www.linkedin.com/in/aditya-prasad-017587375?utm_source=share_via&utm_content=profile&utm_medium=member_android',
+    linkedin:
+      'https://www.linkedin.com/in/aditya-prasad-017587375?utm_source=share_via&utm_content=profile&utm_medium=member_android',
     github: 'https://github.com/adityaaryan599',
     instagram: 'https://www.instagram.com/adityaaryan599',
   },
@@ -21,6 +22,101 @@ export const skills = {
   'Tools & workflow': ['Git', 'GitHub', 'VS Code', 'Canva'],
   'Human skills': ['Communication', 'Teamwork', 'Leadership', 'Project management'],
 };
+
+export const creativeTools = [
+  {
+    name: 'CapCut',
+    type: 'Video Editing',
+    description: 'Short-form editing, reels, transitions and social content.',
+  },
+  {
+    name: 'DaVinci Resolve',
+    type: 'Learning',
+    description: 'Exploring professional editing, colour and post-production.',
+  },
+  {
+    name: 'Canva',
+    type: 'Visual Design',
+    description: 'Posters, social creatives, layouts and event graphics.',
+  },
+  {
+    name: 'PicsArt',
+    type: 'Photo Editing',
+    description: 'Creative photo manipulation and quick visual compositions.',
+  },
+];
+
+export const creativeWorks = [
+  {
+    id: 'DT1tlsdAS5b',
+    title: 'Creative Reel 01',
+    category: 'REEL',
+    description: 'Short-form visual content and editing.',
+    url: 'https://www.instagram.com/reel/DT1tlsdAS5b/',
+  },
+  {
+    id: 'DctYvmMJmVW',
+    title: 'Creative Reel 02',
+    category: 'REEL',
+    description: 'Campus storytelling and short-form content.',
+    url: 'https://www.instagram.com/reel/DctYvmMJmVW/',
+  },
+  {
+    id: 'DcbhqU8JvsB',
+    title: 'Creative Reel 03',
+    category: 'REEL',
+    description: 'Visual storytelling and social media content.',
+    url: 'https://www.instagram.com/reel/DcbhqU8JvsB/',
+  },
+  {
+    id: 'DbsYTUVipPa',
+    title: 'Creative Reel 04',
+    category: 'REEL',
+    description: 'Editing, pacing and visual storytelling.',
+    url: 'https://www.instagram.com/reel/DbsYTUVipPa/',
+  },
+  {
+    id: 'DWQIpO8iSd2',
+    title: 'Creative Reel 05',
+    category: 'REEL',
+    description: 'Creative campus content and production.',
+    url: 'https://www.instagram.com/reel/DWQIpO8iSd2/',
+  },
+  {
+    id: 'DTV39OBDTPZ',
+    title: 'Creative Reel 06',
+    category: 'REEL',
+    description: 'Short-form creative production.',
+    url: 'https://www.instagram.com/reel/DTV39OBDTPZ/',
+  },
+  {
+    id: 'Daivd44uE1x',
+    title: 'Creative Reel 07',
+    category: 'REEL',
+    description: 'Visual content, editing and storytelling.',
+    url: 'https://www.instagram.com/reel/Daivd44uE1x/',
+  },
+];
+
+export const documentary = {
+  id: 'DYh3AB7v5ch',
+  title: 'College Documentary',
+  category: 'FEATURED DOCUMENTARY',
+  description:
+    'A documentary project combining scripting, recording, videography, editing and visual storytelling.',
+  url: 'https://www.instagram.com/reel/DYh3AB7v5ch/',
+};
+
+export const creativeRoles = [
+  'Photography',
+  'Videography',
+  'Video editing',
+  'Scripting',
+  'Recording',
+  'Content creation',
+  'Event coverage',
+  'Team collaboration',
+];
 
 export const journey = [
   ['01', 'Student', 'where it all starts'],
