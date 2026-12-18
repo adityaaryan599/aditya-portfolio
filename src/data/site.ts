@@ -8,12 +8,21 @@ export const siteConfig = {
   profileImage: '/aditya.png',
   email: 'adityaaryan3443@gmail.com',
   socials: {
-    linkedin:
-      'https://www.linkedin.com/in/aditya-prasad-017587375?utm_source=share_via&utm_content=profile&utm_medium=member_android',
+    linkedin: 'https://www.linkedin.com/in/aditya-prasad-017587375',
     github: 'https://github.com/adityaaryan599',
     instagram: 'https://www.instagram.com/adityaaryan599',
   },
 };
+
+export const navItems = [
+  ['Home', '#home'],
+  ['About', '#about'],
+  ['Skills', '#skills'],
+  ['Projects', '#projects'],
+  ['Creative', '#creative'],
+  ['Journey', '#journey'],
+  ['Contact', '#contact'],
+] as const;
 
 export const skills = {
   Programming: ['C', 'Python · learning', 'Problem solving'],
@@ -23,87 +32,192 @@ export const skills = {
   'Human skills': ['Communication', 'Teamwork', 'Leadership', 'Project management'],
 };
 
-export const creativeTools = [
+export type Project = {
+  slug: string;
+  title: string;
+  meta: string;
+  fileLabel: string;
+  tag: string;
+  visualLabel: string;
+  visualTitle: string;
+  description: string;
+  highlights: string[];
+  tech: string[];
+  githubUrl: string | null;
+  liveUrl: string | null;
+};
+
+export const projects: Project[] = [
   {
-    name: 'CapCut',
-    type: 'Video Editing',
-    description: 'Short-form editing, reels, transitions and social content.',
+    slug: 'skillsync-frontend',
+    title: 'SkillSync Frontend',
+    meta: 'PROJECT · FRONTEND',
+    fileLabel: 'Repository-name-skillsync-frontend',
+    tag: '01 / frontend · javascript',
+    visualLabel: 'FRONTEND',
+    visualTitle: 'SkillSync',
+    description:
+      'A JavaScript frontend project exploring how a skills-focused product interface can be structured and built for the web.',
+    highlights: [
+      'Frontend built with JavaScript',
+      'Project code maintained on GitHub',
+    ],
+    tech: ['JavaScript', 'Frontend'],
+    githubUrl:
+      'https://github.com/adityaaryan599/Repository-name-skillsync-frontend',
+    liveUrl: null,
   },
   {
-    name: 'DaVinci Resolve',
-    type: 'Learning',
-    description: 'Exploring professional editing, colour and post-production.',
+    slug: 'ai-website-competition-2026',
+    title: 'AI Website Competition 2026',
+    meta: 'PROJECT · WEBSITE',
+    fileLabel: 'ai-website-competition-2026',
+    tag: '02 / website · vite',
+    visualLabel: 'WEBSITE',
+    visualTitle: 'AI Website',
+    description:
+      'A JavaScript and Vite website project created for an AI website competition, focused on presenting an idea through a modern web experience.',
+    highlights: [
+      'Built with JavaScript and Vite',
+      'Created as a competition website project',
+    ],
+    tech: ['JavaScript', 'Vite', 'Web'],
+    githubUrl:
+      'https://github.com/adityaaryan599/ai-website-competition-2026',
+    liveUrl: null,
   },
   {
-    name: 'Canva',
-    type: 'Visual Design',
-    description: 'Posters, social creatives, layouts and event graphics.',
+    slug: 'pollution-control-awareness',
+    title: 'Pollution Control Awareness Website',
+    meta: 'PROJECT · SOCIAL IMPACT',
+    fileLabel: 'pollution-control.html',
+    tag: '03 / awareness · web',
+    visualLabel: 'SOCIAL IMPACT',
+    visualTitle: 'Pollution Control',
+    description:
+      'A web-based project created to spread awareness about pollution control, environmental protection, and sustainable practices.',
+    highlights: [
+      'Awareness-focused web pages',
+      'Built with HTML and CSS',
+    ],
+    tech: ['HTML', 'CSS', 'Social impact'],
+    githubUrl: null,
+    liveUrl: null,
   },
   {
-    name: 'PicsArt',
-    type: 'Photo Editing',
-    description: 'Creative photo manipulation and quick visual compositions.',
+    slug: 'aditya-portfolio',
+    title: 'Aditya Prasad — Digital Universe Portfolio',
+    meta: 'PROJECT · PORTFOLIO',
+    fileLabel: 'aditya-portfolio',
+    tag: '04 / next.js · creative',
+    visualLabel: 'PORTFOLIO',
+    visualTitle: 'Digital Universe',
+    description:
+      'This portfolio: a Next.js and TypeScript site combining a Three.js hero scene, project showcase, and a creative studio for photography, videography and video editing work.',
+    highlights: [
+      'Next.js, React and TypeScript',
+      'Three.js / React Three Fiber hero scene',
+      'Creative reel and documentary showcase',
+    ],
+    tech: ['Next.js', 'TypeScript', 'Three.js', 'Framer Motion'],
+    githubUrl: 'https://github.com/adityaaryan599/aditya-portfolio',
+    liveUrl: null,
   },
 ];
 
+export const creativeTools = [
+  {
+    name: 'CapCut',
+    type: 'Video editing',
+    description: 'Short-form editing, reels, transitions and social content.',
+    icon: 'scissors',
+  },
+  {
+    name: 'DaVinci Resolve',
+    type: 'Currently learning',
+    description: 'Exploring professional editing, colour and post-production.',
+    icon: 'video',
+  },
+  {
+    name: 'Canva',
+    type: 'Design & posters',
+    description: 'Posters, social creatives, layouts and event graphics.',
+    icon: 'camera',
+  },
+  {
+    name: 'PicsArt',
+    type: 'Visual design',
+    description: 'Creative photo manipulation and quick visual compositions.',
+    icon: 'film',
+  },
+] as const;
+
 export const creativeWorks = [
   {
-    id: 'DT1tlsdAS5b',
+    id: 1,
     title: 'Creative Reel 01',
     category: 'REEL',
     description: 'Short-form visual content and editing.',
+    src: '/videos/reel-01.mp4',
     url: 'https://www.instagram.com/reel/DT1tlsdAS5b/',
   },
   {
-    id: 'DctYvmMJmVW',
+    id: 2,
     title: 'Creative Reel 02',
     category: 'REEL',
     description: 'Campus storytelling and short-form content.',
+    src: '/videos/reel-02.mp4',
     url: 'https://www.instagram.com/reel/DctYvmMJmVW/',
   },
   {
-    id: 'DcbhqU8JvsB',
+    id: 3,
     title: 'Creative Reel 03',
     category: 'REEL',
     description: 'Visual storytelling and social media content.',
+    src: '/videos/reel-03.mp4',
     url: 'https://www.instagram.com/reel/DcbhqU8JvsB/',
   },
   {
-    id: 'DbsYTUVipPa',
+    id: 4,
     title: 'Creative Reel 04',
     category: 'REEL',
     description: 'Editing, pacing and visual storytelling.',
+    src: '/videos/reel-04.mp4',
     url: 'https://www.instagram.com/reel/DbsYTUVipPa/',
   },
   {
-    id: 'DWQIpO8iSd2',
+    id: 5,
     title: 'Creative Reel 05',
     category: 'REEL',
     description: 'Creative campus content and production.',
+    src: '/videos/reel-05.mp4',
     url: 'https://www.instagram.com/reel/DWQIpO8iSd2/',
   },
   {
-    id: 'DTV39OBDTPZ',
+    id: 6,
     title: 'Creative Reel 06',
     category: 'REEL',
     description: 'Short-form creative production.',
+    src: '/videos/reel-06.mp4',
     url: 'https://www.instagram.com/reel/DTV39OBDTPZ/',
   },
   {
-    id: 'Daivd44uE1x',
+    id: 7,
     title: 'Creative Reel 07',
     category: 'REEL',
     description: 'Visual content, editing and storytelling.',
+    src: '/videos/reel-07.mp4',
     url: 'https://www.instagram.com/reel/Daivd44uE1x/',
   },
 ];
 
 export const documentary = {
-  id: 'DYh3AB7v5ch',
   title: 'College Documentary',
   category: 'FEATURED DOCUMENTARY',
   description:
-    'A documentary project combining scripting, recording, videography, editing and visual storytelling.',
+    'A 13-minute horizontal documentary capturing campus, people, moments and the story behind Government Engineering College, Khagaria.',
+  teaser: '/videos/documentary-teaser.mp4',
+  thumbnail: '/videos/documentary-thumbnail.jpg',
   url: 'https://www.instagram.com/reel/DYh3AB7v5ch/',
 };
 
@@ -112,10 +226,9 @@ export const creativeRoles = [
   'Videography',
   'Video editing',
   'Scripting',
-  'Recording',
   'Content creation',
+  'Team management',
   'Event coverage',
-  'Team collaboration',
 ];
 
 export const journey = [
@@ -125,7 +238,7 @@ export const journey = [
   ['04', 'AI & Machine Learning', 'in progress'],
   ['05', 'Real-world projects', 'in progress'],
   ['06', 'Innovation', 'next chapter loading…'],
-];
+] as const;
 
 export const education = [
   {
