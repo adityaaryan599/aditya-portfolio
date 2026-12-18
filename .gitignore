@@ -3,5 +3,7 @@ node_modules
 out
 .DS_Store
 .env*
+!.env.example
 *.log
 npm-debug.log*
+*.tsbuildinfo
