@@ -1251,3 +1251,15 @@ textarea:focus-visible,
   .resume-entry strong { color: #111111; }
   .resume-sheet a { color: #111111; }
 }
+
+/* Resume link inside the mobile menu (the nav Resume button is hidden on small screens) */
+.nav-resume-link { display: none; }
+@media (max-width: 800px) {
+  .nav-links .nav-resume-link {
+    display: block;
+    color: #0b1020;
+    background: #ffffff;
+    font-weight: 700;
+    text-align: center;
+  }
+}
