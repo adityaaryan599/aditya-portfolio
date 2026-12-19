@@ -93,6 +93,13 @@ export default function Nav() {
                 </a>
               );
             })}
+            <Link
+              className="nav-resume-link"
+              href="/resume"
+              onClick={() => setMenuOpen(false)}
+            >
+              Resume
+            </Link>
           </div>
 
           <div className="nav-actions">
