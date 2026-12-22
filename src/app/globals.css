@@ -1541,3 +1541,50 @@ body {
 .orbit-ring-code { border-color: rgba(77,124,254,.4); }
 .orbit-ring-creative { border-color: rgba(255,180,84,.38); }
 .nav-links a.active, .nav-links a:hover { background: rgba(77,124,254,.16); }
+
+/* =========================================================
+   MINIMAL PROFESSIONAL POLISH — typography, spacing, radius
+   ========================================================= */
+/* Typography scale: calmer, consistent */
+.hero h1 { font-size: clamp(3.4rem, 6vw, 6.2rem); line-height: .96; letter-spacing: -.055em; }
+.section-head h2, .contact-grid h2, .creative-copy h2 {
+  font-size: clamp(2.6rem, 4.6vw, 4.4rem); line-height: 1; letter-spacing: -.05em;
+}
+.hero p, .lede { font-size: 1.06rem; line-height: 1.7; }
+.section-label, .eyebrow { letter-spacing: .18em; font-size: .72rem; }
+
+/* Consistent spacing rhythm */
+.section-pad { padding-top: 120px; }
+.craft-section { padding-top: 64px; }
+
+/* One radius language everywhere */
+.glass-card, .glass-panel, .project-card, .skill-card, .activity-card,
+.education-item, .craft-card, .markdown-card, .contact-form,
+.identity-strip, .journey-grid, .bubble-field, .scene-shell {
+  border-radius: 24px;
+}
+.primary-btn, .secondary-btn, .resume-btn { border-radius: 14px; }
+.chip-row span { border-radius: 999px; }
+
+/* Slimmer nav */
+.nav { padding: 10px 14px; border-radius: 20px; }
+.brand-mark { width: 40px; height: 40px; border-radius: 13px; }
+.nav-links a { padding: 9px 14px; font-size: .9rem; border-radius: 12px; }
+.icon-btn { width: 40px; height: 40px; }
+.resume-btn { padding: 10px 16px; }
+
+/* Quiet, fast micro-interactions */
+.primary-btn, .secondary-btn, .nav-links a, .social-grid a,
+.skill-card, .activity-card, .craft-card {
+  transition: transform .25s ease, border-color .25s ease, background .25s ease, filter .25s ease;
+}
+.skill-card:hover, .activity-card:hover, .craft-card:hover {
+  border-color: rgba(77,124,254,.4);
+  transform: translateY(-3px);
+}
+.craft-create:hover { border-color: rgba(255,180,84,.45); }
+
+@media (max-width: 800px) {
+  .section-pad { padding-top: 88px; }
+  .hero h1 { font-size: clamp(3rem, 13vw, 4.6rem); }
+}
