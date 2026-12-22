@@ -1,5 +1,6 @@
 import About from '@/components/About';
 import Contact from '@/components/Contact';
+import Craft from '@/components/Craft';
 import CreativeStudio from '@/components/CreativeStudio';
 import Footer from '@/components/Footer';
 import Hero from '@/components/Hero';
@@ -15,9 +16,10 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <Skills />
-        <Projects />
+        <Craft />
         <CreativeStudio />
+        <Projects />
+        <Skills />
         <Journey />
         <Contact />
       </main>
