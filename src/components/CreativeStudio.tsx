@@ -201,9 +201,9 @@ export default function CreativeStudio() {
       <div className="creative-intro">
         <div className="creative-copy">
           <div className="section-label">
-            <span>05</span>
+            <span>SCENE 03</span>
             <span aria-hidden="true">/</span>
-            <span>media &amp; creative</span>
+            <span>media &amp; creative · REC ●</span>
           </div>
           <h2>
             Stories
