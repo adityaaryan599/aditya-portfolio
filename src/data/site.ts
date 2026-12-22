@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'Aditya Prasad',
   shortName: 'Aditya.',
   initials: 'AP',
-  role: 'AI & ML Student | Digital Builder',
+  role: 'CSE (AI & ML) Student | Video Storyteller',
   college: 'Government Engineering College, Khagaria',
   session: '2025—2029',
   profileImage: '/aditya.png',
@@ -17,9 +17,9 @@ export const siteConfig = {
 export const navItems = [
   ['Home', '#home'],
   ['About', '#about'],
-  ['Skills', '#skills'],
-  ['Projects', '#projects'],
   ['Creative', '#creative'],
+  ['Projects', '#projects'],
+  ['Skills', '#skills'],
   ['Journey', '#journey'],
   ['Contact', '#contact'],
 ] as const;
