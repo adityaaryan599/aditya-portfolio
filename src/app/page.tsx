@@ -8,6 +8,7 @@ import Journey from '@/components/Journey';
 import Nav from '@/components/Nav';
 import Projects from '@/components/Projects';
 import Skills from '@/components/Skills';
+import Timecode from '@/components/Timecode';
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <Timecode />
     </>
   );
 }
