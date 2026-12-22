@@ -23,7 +23,7 @@ export default function Hero() {
           className="eyebrow"
         >
           <span className="dot" aria-hidden="true" />
-          DIGITAL UNIVERSE / 01
+          CSE STUDENT · VIDEO STORYTELLER
         </motion.div>
 
         <motion.h1
@@ -31,13 +31,12 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
-          Building ideas
+          Code in my head.
           <br />
-          into{' '}
           <span className="gradient-text">
-            digital
+            Stories in
             <br />
-            experiences.
+            my frames.
           </span>
         </motion.h1>
 
@@ -47,9 +46,9 @@ export default function Hero() {
           transition={{ delay: 0.25 }}
         >
           I’m <strong>Aditya Prasad</strong>, a CSE (AI &amp; ML) student at{' '}
-          {siteConfig.college}, building web projects and visual stories. I
-          explore technology, build digital projects, and learn in public to
-          turn real-world problems into possibilities.
+          {siteConfig.college}, building web projects with code and telling stories with video
+          and editing. I explore technology, shoot and edit visual
+          stories, and learn in public.
         </motion.p>
 
         <p className="hero-open-to">
@@ -64,8 +63,8 @@ export default function Hero() {
         </div>
 
         <div className="hero-actions">
-          <a className="primary-btn" href="#projects">
-            Explore my work
+          <a className="primary-btn" href="#creative">
+            Watch my stories
             <ArrowDown size={17} />
           </a>
           <a className="secondary-btn" href="#contact">
@@ -85,9 +84,29 @@ export default function Hero() {
         style={reduceMotion ? undefined : { y: heroY }}
       >
         <UniverseScene />
+        <div className="viewfinder" aria-hidden="true">
+          <span className="vf-corner vf-tl" />
+          <span className="vf-corner vf-tr" />
+          <span className="vf-corner vf-bl" />
+          <span className="vf-corner vf-br" />
+          <span className="vf-focus" />
+          <span className="vf-hud vf-hud-top">
+            <span className="vf-rec" /> REC&nbsp;&nbsp;00:00:00:00
+          </span>
+          <span className="vf-hud vf-hud-bottom">
+            f/1.8&nbsp;&nbsp;ISO 100&nbsp;&nbsp;24 FPS&nbsp;&nbsp;4K
+          </span>
+        </div>
         <div className="code-float glass-card" aria-hidden="true">
-          <span>const future = build();</span>
-          <small>{'// one idea at a time'}</small>
+          <span>
+            <span className="tok-kw">const</span> story ={' '}
+            <span className="tok-fn">shoot</span>
+            <span className="tok-punc">()</span>
+            <span className="tok-punc">.</span>
+            <span className="tok-fn">edit</span>
+            <span className="tok-punc">()</span>;
+          </span>
+          <small>{'// code × camera'}</small>
         </div>
         <div className="online-float" aria-hidden="true">
           <span className="dot green" />
