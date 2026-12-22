@@ -4,7 +4,7 @@ import { skills } from '@/data/site';
 export default function Skills() {
   return (
     <section id="skills" className="section-shell section-pad">
-      <SectionLabel index="03" text="toolkit" />
+      <SectionLabel index="05" text="toolkit" />
       <div className="section-head">
         <h2>My tech stack.</h2>
         <p className="lede">
