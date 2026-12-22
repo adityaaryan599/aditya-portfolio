@@ -1388,3 +1388,22 @@ textarea:focus-visible,
 @media (prefers-reduced-motion: reduce) {
   .vf-rec { animation: none; }
 }
+
+/* Clean camera HUD inside the 3D scene (no corner brackets, no overlap) */
+.scene-hud {
+  position: absolute; top: 16px; left: 18px; z-index: 4;
+  display: flex; align-items: center; gap: 7px;
+  font: 700 .72rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .14em; color: rgba(255,255,255,.85);
+  text-shadow: 0 1px 8px rgba(0,0,0,.6); pointer-events: none;
+}
+.scene-hud-bottom { top: auto; bottom: 16px; left: auto; right: 18px; }
+/* Keep floating chips clear of the HUD */
+.code-float { top: 11%; }
+.online-float { bottom: 11%; }
+@media (max-width: 520px) {
+  .code-float { top: 9%; }
+  .online-float { bottom: 9%; }
+  .scene-hud { top: 12px; left: 14px; font-size: .66rem; }
+  .scene-hud-bottom { bottom: 12px; right: 14px; }
+}
