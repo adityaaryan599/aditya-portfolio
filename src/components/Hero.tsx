@@ -84,19 +84,6 @@ export default function Hero() {
         style={reduceMotion ? undefined : { y: heroY }}
       >
         <UniverseScene />
-        <div className="viewfinder" aria-hidden="true">
-          <span className="vf-corner vf-tl" />
-          <span className="vf-corner vf-tr" />
-          <span className="vf-corner vf-bl" />
-          <span className="vf-corner vf-br" />
-          <span className="vf-focus" />
-          <span className="vf-hud vf-hud-top">
-            <span className="vf-rec" /> REC&nbsp;&nbsp;00:00:00:00
-          </span>
-          <span className="vf-hud vf-hud-bottom">
-            f/1.8&nbsp;&nbsp;ISO 100&nbsp;&nbsp;24 FPS&nbsp;&nbsp;4K
-          </span>
-        </div>
         <div className="code-float glass-card" aria-hidden="true">
           <span>
             <span className="tok-kw">const</span> story ={' '}
@@ -112,9 +99,6 @@ export default function Hero() {
           <span className="dot green" />
           SYSTEM ONLINE
           <small>learning_mode: active</small>
-        </div>
-        <div className="hero-orbit-label" aria-hidden="true">
-          03 / CONNECTED IDEAS
         </div>
       </motion.div>
     </section>
