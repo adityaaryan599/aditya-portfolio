@@ -1486,3 +1486,58 @@ textarea:focus-visible,
 /* Floating chips stay above the orbiting logo rings */
 .scene-shell { z-index: 1; }
 .code-float, .online-float { z-index: 10; }
+
+/* =========================================================
+   PALETTE — Midnight Cinema
+   bg #070B14 · surface #0E1626 · text #F2F5FA · muted #8A97AD
+   primary (code) #4D7CFE · creative (camera) #FFB454
+   ========================================================= */
+:root {
+  --bg: #070b14;
+  --panel: rgba(14, 22, 38, .72);
+  --text: #f2f5fa;
+  --muted: #8a97ad;
+  --line: rgba(138, 151, 173, .16);
+  --accent: #4d7cfe;
+  --accent-creative: #ffb454;
+}
+body {
+  background:
+    radial-gradient(1000px 520px at 70% 0%, rgba(77,124,254,.10), transparent 60%),
+    radial-gradient(700px 420px at 15% 20%, rgba(255,180,84,.05), transparent 65%),
+    var(--bg);
+}
+.glass-panel, .glass-card {
+  background: linear-gradient(180deg, rgba(14,22,38,.78), rgba(10,16,28,.62));
+}
+.gradient-text {
+  background: linear-gradient(90deg, #4d7cfe 8%, #8fb0ff 55%, #ffb454 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.primary-btn { background: linear-gradient(135deg, #4d7cfe, #3563e8); box-shadow: 0 14px 40px rgba(77,124,254,.28); }
+.brand-mark { background: linear-gradient(135deg, #4d7cfe, #2b4c9e); box-shadow: 0 12px 30px rgba(77,124,254,.34); }
+.dot { background: var(--accent); box-shadow: 0 0 15px var(--accent); }
+.dot.green { background: #3ddc97; box-shadow: 0 0 15px #3ddc97; }
+.progress {
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.55) 0 1px, transparent 1px 46px),
+    linear-gradient(90deg, #4d7cfe, #ffb454);
+}
+.scene-shell {
+  background: radial-gradient(circle at 50% 46%, rgba(77,124,254,.13), transparent 30%),
+    linear-gradient(180deg, #0e1626, #070b14);
+  border-color: rgba(138,151,173,.22);
+}
+.portrait-center { background: linear-gradient(135deg, rgba(242,245,250,.9), rgba(77,124,254,.5)); }
+.craft-card::before { background: linear-gradient(90deg, #4d7cfe, #8fb0ff); }
+.craft-create::before { background: linear-gradient(90deg, #ffb454, #ff8a3d); }
+.clip-a { background: linear-gradient(135deg, #4d7cfe, #2b4c9e); }
+.clip-b { background: linear-gradient(135deg, #8fb0ff, #4d7cfe); }
+.clip-c { background: linear-gradient(135deg, #ffb454, #ff8a3d); }
+.creative-section .gradient-text {
+  background: linear-gradient(90deg, #ffb454, #ff8a3d);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.orbit-ring-code { border-color: rgba(77,124,254,.4); }
+.orbit-ring-creative { border-color: rgba(255,180,84,.38); }
+.nav-links a.active, .nav-links a:hover { background: rgba(77,124,254,.16); }
