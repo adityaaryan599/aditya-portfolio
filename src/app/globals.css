@@ -1407,3 +1407,78 @@ textarea:focus-visible,
   .scene-hud { top: 12px; left: 14px; font-size: .66rem; }
   .scene-hud-bottom { bottom: 12px; right: 14px; }
 }
+
+/* Orbiting logo badges — coding tools on the inner ring, creative tools outside */
+.orbit-ring {
+  position: absolute; top: 50%; left: 50%; border-radius: 50%;
+  pointer-events: none; z-index: 2;
+}
+.orbit-ring-code {
+  width: 58%; aspect-ratio: 1;
+  border: 1px dashed rgba(126, 176, 255, .35);
+  animation: orbit-spin 26s linear infinite;
+}
+.orbit-ring-creative {
+  width: 84%; aspect-ratio: 1;
+  border: 1px dashed rgba(255, 158, 100, .3);
+  animation: orbit-spin-rev 38s linear infinite;
+}
+.orbit-badge {
+  position: absolute; top: 50%; left: 50%;
+  width: 46px; height: 46px; margin: -23px 0 0 -23px;
+  transform: rotate(var(--a)) translateX(calc(var(--ring-r, 0px))) rotate(calc(-1 * var(--a)));
+}
+.orbit-ring-code .orbit-badge { --ring-r: 0px; }
+.orbit-badge-inner {
+  display: grid; place-items: center; width: 100%; height: 100%;
+  border-radius: 50%; font: 800 .72rem/1 ui-sans-serif, system-ui, sans-serif;
+  color: #fff; border: 2px solid rgba(255,255,255,.85);
+  box-shadow: 0 10px 24px rgba(0,0,0,.4);
+}
+.orbit-ring-code .orbit-badge-inner { animation: orbit-spin-rev 26s linear infinite; }
+.orbit-ring-creative .orbit-badge-inner { animation: orbit-spin 38s linear infinite; font-size: .56rem; }
+.badge-c .orbit-badge-inner { background: linear-gradient(145deg, #5c8dbc, #2b4c7e); }
+.badge-py .orbit-badge-inner { background: linear-gradient(145deg, #ffd343 0 48%, #3776ab 52% 100%); color: #10233b; }
+.badge-java .orbit-badge-inner { background: linear-gradient(145deg, #f89820, #b03a2e); font-size: .62rem; }
+.badge-capcut .orbit-badge-inner { background: linear-gradient(145deg, #2b2b30, #000); font-size: 1rem; }
+.badge-canva .orbit-badge-inner { background: linear-gradient(145deg, #00c4cc, #7d2ae8); }
+.badge-davinci .orbit-badge-inner { background: linear-gradient(145deg, #3a3f4a, #14161c); color: #ffb199; }
+@keyframes orbit-spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+@keyframes orbit-spin-rev {
+  from { transform: translate(-50%, -50%) rotate(360deg); }
+  to { transform: translate(-50%, -50%) rotate(0deg); }
+}
+.orbit-badge-inner { }
+@keyframes badge-upright {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit-ring, .orbit-badge-inner { animation: none !important; }
+}
+
+/* Orbit badge placement fix: radius in container units, badges stay upright */
+.scene-shell { container-type: inline-size; }
+.orbit-ring-code .orbit-badge {
+  transform: rotate(var(--a)) translateX(29cqw) rotate(calc(-1 * var(--a)));
+}
+.orbit-ring-creative .orbit-badge {
+  transform: rotate(var(--a)) translateX(42cqw) rotate(calc(-1 * var(--a)));
+}
+.orbit-ring-code .orbit-badge-inner { animation: badge-counter 26s linear infinite; }
+.orbit-ring-creative .orbit-badge-inner { animation: badge-counter-rev 38s linear infinite; }
+@keyframes badge-counter {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+@keyframes badge-counter-rev {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@media (max-width: 520px) {
+  .orbit-badge { width: 38px; height: 38px; margin: -19px 0 0 -19px; }
+  .orbit-ring-creative .orbit-badge-inner { font-size: .48rem; }
+}
