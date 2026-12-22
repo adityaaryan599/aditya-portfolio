@@ -173,6 +173,13 @@ export default function UniverseScene() {
       </div>
       <div className="orbit orbit-one" aria-hidden="true" />
       <div className="orbit orbit-two" aria-hidden="true" />
+      <div className="scene-hud" aria-hidden="true">
+        <span className="vf-rec" />
+        REC&nbsp;&nbsp;00:00:00:00
+      </div>
+      <div className="scene-hud scene-hud-bottom" aria-hidden="true">
+        f/1.8&nbsp;&nbsp;ISO 100&nbsp;&nbsp;24 FPS
+      </div>
     </div>
   );
 }
