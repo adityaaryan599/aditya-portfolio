@@ -173,6 +173,28 @@ export default function UniverseScene() {
       </div>
       <div className="orbit orbit-one" aria-hidden="true" />
       <div className="orbit orbit-two" aria-hidden="true" />
+      <div className="orbit-ring orbit-ring-code" aria-hidden="true">
+        <span className="orbit-badge badge-c" style={{ '--a': '20deg' } as React.CSSProperties}>
+          <span className="orbit-badge-inner">C</span>
+        </span>
+        <span className="orbit-badge badge-py" style={{ '--a': '140deg' } as React.CSSProperties}>
+          <span className="orbit-badge-inner">Py</span>
+        </span>
+        <span className="orbit-badge badge-java" style={{ '--a': '260deg' } as React.CSSProperties}>
+          <span className="orbit-badge-inner">Java</span>
+        </span>
+      </div>
+      <div className="orbit-ring orbit-ring-creative" aria-hidden="true">
+        <span className="orbit-badge badge-capcut" style={{ '--a': '80deg' } as React.CSSProperties}>
+          <span className="orbit-badge-inner">✂</span>
+        </span>
+        <span className="orbit-badge badge-canva" style={{ '--a': '200deg' } as React.CSSProperties}>
+          <span className="orbit-badge-inner">Canva</span>
+        </span>
+        <span className="orbit-badge badge-davinci" style={{ '--a': '320deg' } as React.CSSProperties}>
+          <span className="orbit-badge-inner">DaVinci</span>
+        </span>
+      </div>
       <div className="scene-hud" aria-hidden="true">
         <span className="vf-rec" />
         REC&nbsp;&nbsp;00:00:00:00
