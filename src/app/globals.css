@@ -1482,3 +1482,7 @@ textarea:focus-visible,
   .orbit-badge { width: 38px; height: 38px; margin: -19px 0 0 -19px; }
   .orbit-ring-creative .orbit-badge-inner { font-size: .48rem; }
 }
+
+/* Floating chips stay above the orbiting logo rings */
+.scene-shell { z-index: 1; }
+.code-float, .online-float { z-index: 10; }
