@@ -1588,3 +1588,71 @@ body {
   .section-pad { padding-top: 88px; }
   .hero h1 { font-size: clamp(3rem, 13vw, 4.6rem); }
 }
+
+/* =========================================================
+   LIQUID GLASS — Midnight Cinema material
+   ========================================================= */
+body {
+  background:
+    radial-gradient(900px 560px at 82% -4%, rgba(77,124,254,.20), transparent 62%),
+    radial-gradient(760px 520px at 8% 32%, rgba(255,180,84,.10), transparent 64%),
+    radial-gradient(820px 600px at 88% 78%, rgba(77,124,254,.12), transparent 64%),
+    var(--bg);
+  background-attachment: fixed;
+}
+/* Frosted glass surfaces with specular top edge */
+.glass-panel, .glass-card {
+  background: linear-gradient(160deg, rgba(180,200,255,.10), rgba(180,200,255,.04) 55%, rgba(180,200,255,.07));
+  border: 1px solid rgba(200,218,255,.16);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.22),
+    inset 0 -1px 0 rgba(255,255,255,.05),
+    0 24px 60px rgba(0,0,0,.34);
+}
+/* Nav: the glassiest element */
+.nav {
+  background: linear-gradient(160deg, rgba(190,208,255,.14), rgba(190,208,255,.05));
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 18px 44px rgba(0,0,0,.36);
+}
+/* Glassy primary button */
+.primary-btn {
+  background: linear-gradient(160deg, rgba(120,160,255,.95), rgba(53,99,232,.92));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 14px 38px rgba(77,124,254,.38);
+}
+.secondary-btn {
+  background: linear-gradient(160deg, rgba(190,208,255,.12), rgba(190,208,255,.04));
+  border-color: rgba(200,218,255,.2);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18);
+}
+.resume-btn {
+  background: linear-gradient(160deg, rgba(255,255,255,.96), rgba(220,230,255,.88));
+  box-shadow: inset 0 1px 0 #fff, 0 10px 28px rgba(0,0,0,.3);
+}
+/* Hero chips + craft cards: glass with identity tints */
+.code-float, .online-float {
+  background: linear-gradient(160deg, rgba(160,190,255,.14), rgba(160,190,255,.05));
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 18px 44px rgba(0,0,0,.34);
+}
+.craft-create {
+  background: linear-gradient(160deg, rgba(255,196,120,.12), rgba(255,180,84,.04) 55%, rgba(255,180,84,.07));
+  border-color: rgba(255,205,150,.18);
+}
+.chip-row span {
+  background: rgba(190,208,255,.07);
+  border-color: rgba(200,218,255,.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+/* Keep heavy blur off small screens for performance */
+@media (max-width: 700px) {
+  .glass-panel, .glass-card { backdrop-filter: blur(14px) saturate(150%); -webkit-backdrop-filter: blur(14px) saturate(150%); }
+  body { background-attachment: scroll; }
+}
