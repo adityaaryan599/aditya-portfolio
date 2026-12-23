@@ -323,6 +323,7 @@ export default function CreativeStudio() {
                   <video
                     ref={isActive ? activeVideoRef : undefined}
                     src={shouldLoad ? video.src : undefined}
+                    poster={video.poster}
                     muted
                     loop
                     playsInline
@@ -366,6 +367,7 @@ export default function CreativeStudio() {
                       />
                       <div className="creative-active-top">
                         <span>{video.category}</span>
+                        <span className="creative-duration">{video.duration}</span>
                         <span>
                           {String(video.id).padStart(2, '0')} /{' '}
                           {String(creativeWorks.length).padStart(2, '0')}
