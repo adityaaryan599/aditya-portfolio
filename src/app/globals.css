@@ -2557,3 +2557,33 @@ html[data-theme="light"] body, body {
 :root[data-theme='light'] .creative-section .creative-tags span {
   color: #5c2a2e; background: rgba(121,11,19,.06); border-color: rgba(121,11,19,.16);
 }
+
+/* Final whole-site audit: leftover blue accents to burgundy */
+:root[data-theme='light'] .chip-row span,
+:root[data-theme='light'] .markdown-card .chip-row span {
+  color: #5c2a2e; background: rgba(121,11,19,.06); border-color: rgba(121,11,19,.16);
+}
+:root[data-theme='light'] .identity-name span,
+:root[data-theme='light'] .identity-os small { color: #8a5a52; }
+:root[data-theme='light'] .craft-tag { color: #a50e1c; }
+:root[data-theme='light'] .project-meta,
+:root[data-theme='light'] .project-kicker,
+:root[data-theme='light'] .project-tag { color: #a50e1c; }
+:root[data-theme='light'] .skill-index,
+:root[data-theme='light'] .activity-index { color: #a50e1c; }
+:root[data-theme='light'] .education-year,
+:root[data-theme='light'] .journey-year { color: #a50e1c; }
+:root[data-theme='light'] .bubble {
+  background: linear-gradient(160deg, #a50e1c, #790b13);
+  border: 1px solid rgba(121,11,19,.4); color: #fff0dc;
+  box-shadow: 0 16px 36px rgba(121,11,19,.28);
+}
+:root[data-theme='light'] .contact-form label,
+:root[data-theme='light'] .form-kicker { color: #790b13; }
+:root[data-theme='light'] .footer-kicker { color: #a50e1c; }
+@media (max-width: 700px) {
+  .scene-hud .hud-time { display: none; }
+  .code-float { top: 12px; }
+}
+@media (max-width: 700px) { .code-float { top: 46px; } }
+:root[data-theme='light'] .craft-kicker { color: #a50e1c; }
