@@ -2587,3 +2587,11 @@ html[data-theme="light"] body, body {
 }
 @media (max-width: 700px) { .code-float { top: 46px; } }
 :root[data-theme='light'] .craft-kicker { color: #a50e1c; }
+
+/* Documentary: thumbnail already carries title text */
+.documentary-bottom > div { display: none; }
+.documentary-bottom { justify-content: flex-end; padding: 20px 22px; }
+.documentary-instagram {
+  background: rgba(10,4,6,.55); color: #fff0dc;
+  border: 1px solid rgba(255,240,220,.35); backdrop-filter: blur(8px);
+}
