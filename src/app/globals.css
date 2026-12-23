@@ -1795,3 +1795,31 @@ html, body { overflow-x: clip; }
   background: rgba(7,11,20,.55); border: 1px solid rgba(255,180,84,.4);
   color: #ffb454; border-radius: 999px; padding: 3px 9px;
 }
+
+/* Hairline aperture figure in the create card (engine: @lucasmarkes/hairline, MIT) */
+.aperture-figure {
+  margin: 0 auto 18px; max-width: 320px;
+  --hairline-plate: #101827;
+  --hairline-hi: #ffb454;
+  --hairline-edge: #8fb0ff;
+  --hairline-mid: #4d648f;
+  --hairline-lo: #2a3a5c;
+}
+:root[data-theme='light'] .aperture-figure {
+  --hairline-plate: #f2f5fb;
+  --hairline-hi: #c96a00;
+  --hairline-edge: #4d6cae;
+  --hairline-mid: #93a9cf;
+  --hairline-lo: #cfdaee;
+}
+.aperture-stage { width: 100%; }
+.aperture-readout {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  margin-top: 2px;
+  font-family: var(--font-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+.aperture-readout > span:first-child {
+  color: var(--accent-creative); font-weight: 600; font-size: .95rem;
+  font-variant-numeric: tabular-nums; min-width: 4ch;
+}
+.aperture-hint { color: var(--muted); font-size: .68rem; letter-spacing: .04em; text-align: right; }
