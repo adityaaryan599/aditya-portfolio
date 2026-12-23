@@ -9,6 +9,7 @@ import Nav from '@/components/Nav';
 import Projects from '@/components/Projects';
 import Skills from '@/components/Skills';
 import Timecode from '@/components/Timecode';
+import Reveal from '@/components/Reveal';
 
 export default function Home() {
   return (
@@ -16,13 +17,13 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <About />
-        <Craft />
-        <CreativeStudio />
-        <Projects />
-        <Skills />
-        <Journey />
-        <Contact />
+        <Reveal><About /></Reveal>
+        <Reveal><Craft /></Reveal>
+        <Reveal><CreativeStudio /></Reveal>
+        <Reveal><Projects /></Reveal>
+        <Reveal><Skills /></Reveal>
+        <Reveal><Journey /></Reveal>
+        <Reveal><Contact /></Reveal>
       </main>
       <Footer />
       <Timecode />
