@@ -2022,3 +2022,9 @@ a { color: #790b13; }
   word-spacing: .06em;
 }
 .hero h1, .section-head h2, .contact-grid h2, .creative-copy h2 { color: #3d060c; }
+
+/* Big headings in Deep Crimson Burgundy, like the reference poster */
+.section-head h2, .contact-grid h2, .creative-copy h2, .footer-line,
+.project-content h3, .craft-card h3 {
+  color: #790b13;
+}
