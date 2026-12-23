@@ -2002,3 +2002,15 @@ a { color: #790b13; }
 .rec-dot { background: #c8102e; }
 .creative-card, .reel-card { border-color: rgba(121,11,19,.2); }
 ::selection { background: #790b13; color: #fff0dc; }
+
+/* Uniform cards like project cards + no italics */
+.hero p, .lede, em, i { font-style: normal; }
+.glass-card, .craft-card, .craft-create, .skill-card, .activity-card,
+.education-item, .markdown-card, .journey-grid, .identity-strip,
+.contact-form, .creative-card, .reel-card {
+  background: linear-gradient(180deg, rgba(255,252,246,.94), rgba(255,244,228,.96));
+  border: 1px solid rgba(121,11,19,.16);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 16px 40px rgba(121,11,19,.1);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
