@@ -2595,3 +2595,13 @@ html[data-theme="light"] body, body {
   background: rgba(10,4,6,.55); color: #fff0dc;
   border: 1px solid rgba(255,240,220,.35); backdrop-filter: blur(8px);
 }
+
+/* Documentary note bar: cream/burgundy, no blue */
+:root[data-theme='light'] .documentary-note, .documentary-note {
+  background: linear-gradient(180deg, rgba(255,252,246,.96), rgba(255,244,228,.98));
+  border: 1px solid rgba(121,11,19,.16);
+  box-shadow: 0 14px 36px rgba(121,11,19,.1);
+}
+.documentary-note > span { color: #a50e1c; }
+:root[data-theme='light'] .documentary-note p, .documentary-note p { color: #7a4a44; }
+.documentary-player { box-shadow: 0 24px 60px rgba(121,11,19,.22); border-color: rgba(121,11,19,.25); }
