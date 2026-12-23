@@ -2277,3 +2277,41 @@ html[data-theme="light"] body, body {
   color: #fff0dc;
   box-shadow: 0 16px 36px rgba(121,11,19,.28);
 }
+
+/* Desktop alignment audit: even grids, no scattered offsets */
+@media (min-width: 901px) {
+  .craft-grid { grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; }
+  .craft-create { transform: none; }
+  .craft-card { height: 100%; }
+  .projects-list .project-card { margin-left: 0; margin-right: 0; }
+  .projects-list .project-card .project-visual { min-height: 420px; }
+  .skills-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; align-items: stretch; }
+  .skills-grid .skill-card:first-child { grid-column: auto; }
+  .skill-card { height: 100%; }
+  .activity-grid { gap: 20px; align-items: stretch; }
+  .activity-grid .activity-card:nth-child(2) { transform: none; }
+  .activity-card { height: 100%; }
+  .journey-grid { gap: 0; }
+  .journey-card { min-height: 180px; }
+  .education-list { gap: 16px; }
+  .two-col, .contact-grid { gap: 48px; }
+}
+@media (min-width: 901px) and (max-width: 1150px) {
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .activity-grid { grid-template-columns: repeat(3, 1fr); }
+}
+/* Leftover blue outside the universe -> burgundy/cream */
+.section-label, .eyebrow { color: #a50e1c; }
+.resume-btn { background: linear-gradient(160deg, #a50e1c, #790b13); color: #fff0dc; }
+.project-visual {
+  background: radial-gradient(circle at 54% 50%, rgba(200,16,46,.28), transparent 32%),
+    linear-gradient(145deg, #4a0810, #2a0408);
+}
+.mini-window { background: rgba(42,4,8,.85); border-color: rgba(255,240,220,.25); }
+.mini-title { color: #fff0dc; }
+.mini-pill, .project-meta, .project-file { color: #d8b8a6; }
+.project-tag { color: #ff8a7a; }
+.toolkit-tile, .tool-tile {
+  background: linear-gradient(180deg, rgba(255,252,246,.96), rgba(255,244,228,.98));
+  border: 1px solid rgba(121,11,19,.16); color: #3d060c;
+}
