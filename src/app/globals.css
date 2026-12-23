@@ -2439,3 +2439,11 @@ html[data-theme="light"] body, body {
 .hero { padding-bottom: 8px; }
 .section-pad { padding-top: 72px; padding-bottom: 72px; }
 @media (max-width: 800px) { .section-pad { padding-top: 56px; padding-bottom: 56px; } }
+
+/* Chips anchored inside the universe panel */
+.hero-visual { position: relative; height: fit-content; }
+.online-float { left: 5%; bottom: 5%; }
+.code-float { top: 5%; right: 5%; }
+@media (max-width: 520px) {
+  .online-float { left: 4%; bottom: 4%; padding: 10px 13px; width: auto; }
+}
