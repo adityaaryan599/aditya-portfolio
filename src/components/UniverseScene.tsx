@@ -35,7 +35,7 @@ function Particles({ count }: { count: number }) {
         size={0.018}
         sizeAttenuation
         depthWrite={false}
-        color="#8fb6ff"
+        color="#a50e1c"
       />
     </Points>
   );
@@ -52,8 +52,8 @@ function Core() {
     <Float speed={1.2} rotationIntensity={0.2} floatIntensity={0.35}>
       <Sphere ref={ref} args={[0.52, 48, 48]}>
         <meshPhysicalMaterial
-          color="#eef4ff"
-          emissive="#8ea8ff"
+          color="#fff0dc"
+          emissive="#790b13"
           emissiveIntensity={0.8}
           roughness={0.2}
           metalness={0.15}
@@ -61,10 +61,10 @@ function Core() {
         />
       </Sphere>
       <Ring args={[0.74, 0.76, 96]} rotation={[Math.PI / 2.5, 0.2, 0]}>
-        <meshBasicMaterial color="#79a7ff" transparent opacity={0.6} />
+        <meshBasicMaterial color="#c8102e" transparent opacity={0.6} />
       </Ring>
       <Ring args={[0.92, 0.925, 96]} rotation={[Math.PI / 2.1, -0.8, 0.4]}>
-        <meshBasicMaterial color="#b48bff" transparent opacity={0.34} />
+        <meshBasicMaterial color="#e8c9a0" transparent opacity={0.34} />
       </Ring>
     </Float>
   );
@@ -90,7 +90,7 @@ function Orbiters() {
           >
             <sphereGeometry args={[0.09, 20, 20]} />
             <meshBasicMaterial
-              color={['#7eb0ff', '#ab82ff', '#77d5ef', '#b28cff'][i]}
+              color={['#a50e1c', '#790b13', '#e8c9a0', '#c8102e'][i]}
             />
           </mesh>
         );
@@ -154,8 +154,8 @@ export default function UniverseScene() {
         aria-hidden="true"
       >
         <ambientLight intensity={1.3} />
-        <pointLight position={[2, 1, 4]} intensity={2.5} color="#83a6ff" />
-        <pointLight position={[-2, -1, 3]} intensity={1.8} color="#b88cff" />
+        <pointLight position={[2, 1, 4]} intensity={2.5} color="#c8102e" />
+        <pointLight position={[-2, -1, 3]} intensity={1.8} color="#e8c9a0" />
         <Particles count={smallScreen ? 350 : 850} />
         <Core />
         <Orbiters />
