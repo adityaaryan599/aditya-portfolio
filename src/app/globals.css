@@ -2467,3 +2467,11 @@ html[data-theme="light"] body, body {
   }
 }
 .badge-py .badge-logo, .badge-java .badge-logo { width: 88%; height: 88%; }
+
+/* Readable labelled badges restored */
+.badge-py .orbit-badge-inner { background: linear-gradient(145deg, #ffd343 0 48%, #3776ab 52% 100%); color: #10233b; }
+.badge-java .orbit-badge-inner { background: linear-gradient(145deg, #f89820, #b03a2e); color: #fff; }
+.badge-capcut .orbit-badge-inner { background: linear-gradient(145deg, #2b2b30, #000); color: #fff; font-size: .52rem; }
+.badge-canva .orbit-badge-inner { background: linear-gradient(145deg, #00c4cc, #7d2ae8); color: #fff; }
+.badge-davinci .orbit-badge-inner { background: linear-gradient(145deg, #3a3f4a, #14161c); color: #ffb199; font-size: .5rem; }
+.orbit-badge-inner { letter-spacing: .01em; text-align: center; }
