@@ -2046,3 +2046,18 @@ a { color: #790b13; }
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+
+/* Three-colour system: cream + burgundy site, midnight blue universe */
+.scene-shell {
+  background: radial-gradient(circle at 50% 46%, rgba(77,124,254,.22), transparent 30%),
+    linear-gradient(180deg, #0e1626, #070b14);
+  border-color: rgba(77,124,254,.35);
+}
+.scene-hud { color: #dbe6ff; }
+.orbit-ring-code { border-color: rgba(77,124,254,.5); }
+.orbit-ring-creative { border-color: rgba(255,180,84,.45); }
+.code-float, .online-float {
+  background: linear-gradient(160deg, rgba(23,35,61,.88), rgba(14,22,38,.82));
+  color: #eef4ff; border-color: rgba(77,124,254,.3);
+}
+.code-float small, .online-float small { color: #8a97ad; }
