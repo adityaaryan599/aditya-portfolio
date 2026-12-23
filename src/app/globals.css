@@ -1964,3 +1964,19 @@ body::after { opacity: .035; }
   background: rgba(255,252,246,.85); color: #3d060c; border-color: rgba(121,11,19,.22);
 }
 @media (max-width: 700px) { body { background-attachment: scroll; } }
+
+/* Font combination like the reference: condensed display + italic lede + tracked labels */
+h1, h2, h3, .footer-line {
+  font-family: var(--font-display), Anton, Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  line-height: .95;
+}
+.hero h1 { font-size: clamp(4rem, 8vw, 7.6rem); letter-spacing: .005em; }
+.section-head h2, .contact-grid h2, .creative-copy h2 { font-size: clamp(3rem, 5.6vw, 5.2rem); }
+.hero p, .lede { font-style: italic; }
+.eyebrow, .section-label { letter-spacing: .28em; }
+.nav-links a { text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; font-weight: 700; }
+.brand-name { text-transform: uppercase; letter-spacing: .12em; }
+@media (max-width: 800px) { .hero h1 { font-size: clamp(3.4rem, 15vw, 5rem); } }
