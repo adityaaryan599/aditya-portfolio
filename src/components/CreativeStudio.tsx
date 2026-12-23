@@ -599,8 +599,8 @@ export default function CreativeStudio() {
             <Camera size={22} aria-hidden="true" />
           </div>
           <div>
-            <div className="creative-kicker">CAMPUS · CREATIVE · TEAM</div>
-            <h3>Photography &amp; Videography Club</h3>
+            <div className="creative-kicker">PHOTOGRAPHY & SOCIAL MEDIA CLUB</div>
+            <h3>TRIKSHA</h3>
             <p>
               Managing and contributing to the college photography and
               videography ecosystem — covering events, creating reels,
