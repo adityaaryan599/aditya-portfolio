@@ -2,39 +2,15 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { FileText, Menu, Moon, Sun, X } from 'lucide-react';
+import { FileText, Menu, X } from 'lucide-react';
 import { motion, useScroll } from 'framer-motion';
 import { navItems, siteConfig } from '@/data/site';
 
-type Theme = 'dark' | 'light';
 
 export default function Nav() {
-  const [theme, setTheme] = useState<Theme>('dark');
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string>('home');
   const { scrollYProgress } = useScroll();
-
-  // Initialise from the theme the inline script already applied
-  // (saved preference, otherwise the system preference).
-  useEffect(() => {
-    const applied = document.documentElement.dataset.theme;
-    if (applied === 'light' || applied === 'dark') {
-      setTheme(applied);
-    }
-  }, []);
-
-  const toggleTheme = () => {
-    setTheme((current) => {
-      const next: Theme = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.dataset.theme = next;
-      try {
-        window.localStorage.setItem('theme', next);
-      } catch {
-        // Storage may be unavailable; the theme still applies for this visit.
-      }
-      return next;
-    });
-  };
 
   // Highlight the nav item for the section currently in view.
   useEffect(() => {
@@ -56,8 +32,6 @@ export default function Nav() {
     sections.forEach((section) => observer.observe(section));
     return () => observer.disconnect();
   }, []);
-
-  const dark = theme === 'dark';
 
   return (
     <>
@@ -103,16 +77,6 @@ export default function Nav() {
           </div>
 
           <div className="nav-actions">
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={toggleTheme}
-              aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-              aria-pressed={!dark}
-            >
-              {dark ? <Sun size={18} /> : <Moon size={18} />}
-            </button>
-
             <Link className="resume-btn" href="/resume">
               <FileText size={17} />
               Resume
