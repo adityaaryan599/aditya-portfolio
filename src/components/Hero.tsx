@@ -12,9 +12,9 @@ const UniverseScene = dynamic(() => import('@/components/UniverseScene'), {
 export default function Hero() {
   const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll();
-  const heroY = useTransform(scrollYProgress, [0, 0.22], [0, -120]);
-  const heroScale = useTransform(scrollYProgress, [0, 0.22], [1, 0.88]);
-  const heroOpacity = useTransform(scrollYProgress, [0, 0.22], [1, 0.25]);
+  const heroY = useTransform(scrollYProgress, [0, 0.35], [0, -60]);
+  const heroScale = useTransform(scrollYProgress, [0, 0.35], [1, 0.96]);
+  const heroOpacity = useTransform(scrollYProgress, [0, 0.35], [1, 0.9]);
 
   return (
     <section id="home" className="hero section-shell">
