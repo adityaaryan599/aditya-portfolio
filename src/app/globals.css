@@ -2196,3 +2196,43 @@ html[data-theme="light"] body, body {
   color: #eef4ff;
   box-shadow: 0 18px 40px rgba(7,11,20,.45);
 }
+
+/* Cream ground, winning specificity */
+:root[data-theme='light'] body {
+  background:
+    radial-gradient(1000px 600px at 82% -4%, rgba(121,11,19,.10), transparent 62%),
+    radial-gradient(760px 520px at 8% 32%, rgba(200,16,46,.06), transparent 64%),
+    linear-gradient(180deg, #fff6e6 0%, #fff0dc 45%, #f7e3c8 100%);
+  background-attachment: fixed;
+}
+@media (max-width: 700px) { :root[data-theme='light'] body { background-attachment: scroll; } }
+
+/* Cards: light blue gradient in the light theme */
+:root[data-theme='light'] .glass-card, :root[data-theme='light'] .craft-card,
+:root[data-theme='light'] .craft-create, :root[data-theme='light'] .skill-card,
+:root[data-theme='light'] .activity-card, :root[data-theme='light'] .education-item,
+:root[data-theme='light'] .markdown-card, :root[data-theme='light'] .journey-grid,
+:root[data-theme='light'] .journey-card, :root[data-theme='light'] .identity-strip,
+:root[data-theme='light'] .contact-form, :root[data-theme='light'] .project-card,
+:root[data-theme='light'] .creative-card, :root[data-theme='light'] .reel-card,
+:root[data-theme='light'] .toolkit-card, :root[data-theme='light'] .club-card {
+  background: linear-gradient(160deg, #eef4ff 0%, #dbe6ff 55%, #c9d9fb 100%);
+  border: 1px solid rgba(77,124,254,.28);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 18px 44px rgba(43,74,203,.16);
+  color: #14213d;
+}
+.glass-card p, .craft-card p, .skill-card p, .activity-card p,
+.markdown-card p, .project-content p, .identity-name span { color: #41557a; }
+.markdown-card .filebar { color: #2b4acb; border-bottom-color: rgba(77,124,254,.25); }
+.chip-row span { background: rgba(255,255,255,.55); border-color: rgba(77,124,254,.3); color: #24365e; }
+.skill-list { color: #41557a; }
+.skill-list span { border-bottom-color: rgba(77,124,254,.2); }
+.skill-index, .activity-index { color: #2b4acb; }
+.contact-form input, .contact-form textarea {
+  background: rgba(255,255,255,.75); color: #14213d; border-color: rgba(77,124,254,.32);
+}
+.contact-form label, .form-kicker { color: #41557a; }
+.social-grid a {
+  background: linear-gradient(160deg, #eef4ff, #dbe6ff);
+  border-color: rgba(77,124,254,.28); color: #2b4acb;
+}
