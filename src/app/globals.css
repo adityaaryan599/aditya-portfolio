@@ -2035,3 +2035,14 @@ a { color: #790b13; }
 .markdown-card h3, .contact-form h3 {
   color: #1a0a0c;
 }
+
+/* Hero heading: burgundy + cream combination */
+.hero h1 { color: #790b13; }
+.hero h1 .gradient-text {
+  color: #fff0dc;
+  background: linear-gradient(160deg, #a50e1c, #790b13);
+  padding: 0 .18em;
+  border-radius: .12em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
