@@ -571,7 +571,7 @@ export default function CreativeStudio() {
             id: '03UKl9Tx-Fs',
             title:
               'Introducing TRIKSHA - Photography and Social Media Club - GEC Khagaria (BEU-Patna)',
-            label: 'CLUB FILM · YOUTUBE',
+            label: 'CLUB INTRO FILM · YOUTUBE',
           },
         ].map((video) => (
           <article className="youtube-card" key={video.id}>
