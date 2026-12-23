@@ -2014,3 +2014,11 @@ a { color: #790b13; }
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
+
+/* Anton headings: real letter breathing room (beats old negative tracking) */
+.hero h1, .section-head h2, .contact-grid h2, .creative-copy h2,
+.project-content h3, .mini-title, .footer-line, h1, h2, h3 {
+  letter-spacing: .045em;
+  word-spacing: .06em;
+}
+.hero h1, .section-head h2, .contact-grid h2, .creative-copy h2 { color: #3d060c; }
