@@ -1787,3 +1787,11 @@ html, body { overflow-x: clip; }
 .contact-form button[disabled] {
   background: rgba(77,124,254,.35); color: rgba(238,243,255,.65); cursor: not-allowed;
 }
+
+/* Scene labels kept as film-slate identity, quieter tracking */
+.section-label, .eyebrow { letter-spacing: .1em; font-size: .68rem; }
+.creative-duration {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  background: rgba(7,11,20,.55); border: 1px solid rgba(255,180,84,.4);
+  color: #ffb454; border-radius: 999px; padding: 3px 9px;
+}
