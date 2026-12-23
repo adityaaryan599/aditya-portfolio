@@ -186,7 +186,12 @@ export default function UniverseScene() {
       </div>
       <div className="orbit-ring orbit-ring-creative" aria-hidden="true">
         <span className="orbit-badge badge-capcut" style={{ '--a': '80deg' } as React.CSSProperties}>
-          <span className="orbit-badge-inner">✂</span>
+          <span className="orbit-badge-inner" aria-label="CapCut">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="3" /><circle cx="6" cy="18" r="3" />
+              <path d="M8.1 7.9 20 19M8.1 16.1 20 5" />
+            </svg>
+          </span>
         </span>
         <span className="orbit-badge badge-canva" style={{ '--a': '200deg' } as React.CSSProperties}>
           <span className="orbit-badge-inner">Canva</span>
