@@ -229,7 +229,7 @@ export const documentary = {
   title: 'College Documentary',
   category: 'FEATURED DOCUMENTARY',
   description:
-    'A 13-minute horizontal documentary capturing campus, people, moments and the story behind Government Engineering College, Khagaria.',
+    'Films I have shot and edited — a 13-minute college documentary, a campus tour, and the TRIKSHA club film. Campus, people, moments, and the stories behind Government Engineering College, Khagaria.',
   teaser: '/videos/documentary-teaser.mp4',
   thumbnail: '/videos/documentary-thumbnail.jpg',
   url: 'https://www.instagram.com/reel/DYh3AB7v5ch/',
