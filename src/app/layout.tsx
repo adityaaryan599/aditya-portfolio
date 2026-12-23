@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   },
 };
 
-const themeInitScript = `(function(){try{var saved=window.localStorage.getItem('theme');var theme=saved==='light'||saved==='dark'?saved:(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=theme;}catch(e){document.documentElement.dataset.theme='dark';}})();`;
+const themeInitScript = `(function(){document.documentElement.dataset.theme='light';})();`;
 
 const personJsonLd = {
   '@context': 'https://schema.org',
