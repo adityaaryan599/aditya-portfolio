@@ -2324,3 +2324,33 @@ html[data-theme="light"] body, body {
   .hero { padding-top: 96px; }
   .scene-shell { width: min(440px, 100%); }
 }
+
+/* Documentary heading: remembering in burgundy, letters breathing */
+.documentary-header h3 { letter-spacing: .06em; word-spacing: .08em; line-height: 1.1; }
+.documentary-header h3 span { color: #790b13; }
+
+/* Universe: keep its size, just lift the hero up */
+.hero { min-height: auto; padding-top: 100px; padding-bottom: 24px; align-items: start; }
+.scene-shell { width: min(640px, 100%); }
+.hero-visual { align-items: flex-start; }
+
+/* Code chip exactly like SYSTEM ONLINE chip, top-right, unsqueezed */
+:root[data-theme='light'] .code-float, .code-float {
+  top: 5%; right: 5%;
+  transform: none;
+  padding: 14px 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(77,124,254,.35);
+  background: rgba(10,20,44,.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #eef4ff;
+  white-space: nowrap;
+}
+.code-float .tok-kw { color: #8fb6ff; }
+.code-float .tok-fn { color: #ffb454; }
+.code-float small { color: #8a97ad; }
+@media (max-width: 520px) {
+  .code-float { top: 4%; right: 4%; padding: 10px 13px; font-size: .72rem; }
+  .online-float { transform: none; }
+}
