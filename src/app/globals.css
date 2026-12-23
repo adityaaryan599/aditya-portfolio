@@ -1768,3 +1768,22 @@ body::after {
   .skills-grid .skill-card:first-child { grid-column: span 2; }
   .activity-grid .activity-card:nth-child(2) { transform: translateY(18px); }
 }
+
+/* Hallmark fixes: tinted whites, dvh, overflow clip, focus outline */
+html, body { overflow-x: clip; }
+.hero { min-height: 100dvh; }
+.primary-btn, .nav-links a.active, .nav-links a:hover,
+.creative-active-bottom h3, .creative-instagram-link,
+.creative-play-button, .creative-mini-play,
+.documentary-play, .documentary-pause, .documentary-bottom h4,
+.craft-lens, .orbit-badge-inner { color: #eef3ff; }
+.resume-btn { background: linear-gradient(160deg, #f4f7ff, #dbe6ff); }
+.portrait-center img, .portrait-wrap img { background: #e8eefc; }
+.craft-playhead { background: #eef3ff; }
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.contact-form button[disabled] {
+  background: rgba(77,124,254,.35); color: rgba(238,243,255,.65); cursor: not-allowed;
+}
