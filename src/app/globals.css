@@ -2422,3 +2422,9 @@ html[data-theme="light"] body, body {
   .hero h1 { font-size: clamp(3.2rem, 5.4vw, 5.4rem); margin: 28px 0 22px; }
   .hero { padding-top: 96px; }
 }
+
+/* Universe ends at FRAMES, not below the headline block */
+@media (min-width: 901px) {
+  .hero-visual { align-items: flex-start; }
+  .scene-shell { height: min(580px, calc(100svh - 210px)); }
+}
