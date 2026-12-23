@@ -159,6 +159,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Short-form visual content and editing.',
     src: '/videos/reel-01.mp4',
+    poster: '/images/posters/reel-01.jpg',
+    duration: '0:30',
     url: 'https://www.instagram.com/reel/DT1tlsdAS5b/',
   },
   {
@@ -167,6 +169,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Campus storytelling and short-form content.',
     src: '/videos/reel-02.mp4',
+    poster: '/images/posters/reel-02.jpg',
+    duration: '0:42',
     url: 'https://www.instagram.com/reel/DctYvmMJmVW/',
   },
   {
@@ -175,6 +179,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Visual storytelling and social media content.',
     src: '/videos/reel-03.mp4',
+    poster: '/images/posters/reel-03.jpg',
+    duration: '0:11',
     url: 'https://www.instagram.com/reel/DcbhqU8JvsB/',
   },
   {
@@ -183,6 +189,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Editing, pacing and visual storytelling.',
     src: '/videos/reel-04.mp4',
+    poster: '/images/posters/reel-04.jpg',
+    duration: '0:20',
     url: 'https://www.instagram.com/reel/DbsYTUVipPa/',
   },
   {
@@ -191,6 +199,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Creative campus content and production.',
     src: '/videos/reel-05.mp4',
+    poster: '/images/posters/reel-05.jpg',
+    duration: '0:28',
     url: 'https://www.instagram.com/reel/DWQIpO8iSd2/',
   },
   {
@@ -199,6 +209,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Short-form creative production.',
     src: '/videos/reel-06.mp4',
+    poster: '/images/posters/reel-06.jpg',
+    duration: '0:15',
     url: 'https://www.instagram.com/reel/DTV39OBDTPZ/',
   },
   {
@@ -207,6 +219,8 @@ export const creativeWorks = [
     category: 'REEL',
     description: 'Visual content, editing and storytelling.',
     src: '/videos/reel-07.mp4',
+    poster: '/images/posters/reel-07.jpg',
+    duration: '0:48',
     url: 'https://www.instagram.com/reel/Daivd44uE1x/',
   },
 ];
