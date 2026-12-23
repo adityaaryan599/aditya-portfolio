@@ -2485,3 +2485,8 @@ html[data-theme="light"] body, body {
   .scroll-hint { display: none; }
   .hero { gap: 28px; }
 }
+
+@media (max-width: 700px) {
+  .scene-hud { display: flex; }
+  .scene-hud-bottom { display: none; }
+}
