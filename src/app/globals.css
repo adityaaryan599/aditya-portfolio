@@ -2428,3 +2428,8 @@ html[data-theme="light"] body, body {
   .hero-visual { align-items: flex-start; }
   .scene-shell { height: min(580px, calc(100svh - 210px)); }
 }
+
+/* Universe height matches headline block exactly (CODE to FRAMES) */
+@media (min-width: 901px) {
+  .scene-shell { height: clamp(380px, 34vw, 460px); }
+}
