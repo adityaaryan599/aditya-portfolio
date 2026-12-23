@@ -2475,3 +2475,13 @@ html[data-theme="light"] body, body {
 .badge-canva .orbit-badge-inner { background: linear-gradient(145deg, #00c4cc, #7d2ae8); color: #fff; }
 .badge-davinci .orbit-badge-inner { background: linear-gradient(145deg, #3a3f4a, #14161c); color: #ffb199; font-size: .5rem; }
 .orbit-badge-inner { letter-spacing: .01em; text-align: center; }
+
+/* Mobile universe: compact chips, no HUD overlap */
+@media (max-width: 700px) {
+  .code-float { top: 12px; right: 12px; padding: 9px 12px; font-size: .68rem; border-radius: 14px; }
+  .online-float { left: 12px; bottom: 12px; padding: 9px 12px; width: auto; font-size: .68rem; border-radius: 14px; }
+  .online-float small { padding-left: 13px; }
+  .scene-hud, .hud-bottom, .hud-right { display: none; }
+  .scroll-hint { display: none; }
+  .hero { gap: 28px; }
+}
