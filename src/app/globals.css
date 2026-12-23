@@ -1823,3 +1823,63 @@ html, body { overflow-x: clip; }
   font-variant-numeric: tabular-nums; min-width: 4ch;
 }
 .aperture-hint { color: var(--muted); font-size: .68rem; letter-spacing: .04em; text-align: right; }
+
+/* =========================================================
+   PALETTE TRIAL — Deep Crimson Burgundy #790B13 + Warm Ivory Cream #FFF0DC
+   ========================================================= */
+:root {
+  --bg: #2a0408;
+  --panel: rgba(80, 10, 18, .55);
+  --text: #fff0dc;
+  --muted: #d8b8a6;
+  --line: rgba(255, 240, 220, .16);
+  --accent: #c8102e;
+  --accent-creative: #fff0dc;
+}
+body {
+  background:
+    radial-gradient(1000px 600px at 82% -4%, rgba(121,11,19,.55), transparent 62%),
+    radial-gradient(760px 520px at 8% 32%, rgba(121,11,19,.32), transparent 64%),
+    radial-gradient(860px 620px at 90% 80%, rgba(160,20,32,.22), transparent 64%),
+    linear-gradient(180deg, #3d060c 0%, var(--bg) 45%, #1c0205 100%);
+  background-attachment: fixed;
+}
+.glass-panel, .glass-card {
+  background: linear-gradient(160deg, rgba(255,240,220,.09), rgba(121,11,19,.18) 55%, rgba(255,240,220,.05));
+  border-color: rgba(255,240,220,.16);
+}
+.nav { background: linear-gradient(160deg, rgba(255,240,220,.12), rgba(121,11,19,.22)); }
+.gradient-text, .creative-section .gradient-text { color: #fff0dc; }
+.primary-btn {
+  background: linear-gradient(160deg, #fff0dc, #f3ddba);
+  color: #790b13;
+  box-shadow: inset 0 1px 0 #fff, 0 14px 40px rgba(121,11,19,.5);
+}
+.brand-mark { background: linear-gradient(135deg, #a50e1c, #790b13); box-shadow: 0 12px 30px rgba(121,11,19,.5); }
+.dot { background: #ffdf9e; box-shadow: 0 0 15px #ffdf9e; }
+.progress {
+  background:
+    repeating-linear-gradient(90deg, rgba(255,240,220,.55) 0 1px, transparent 1px 46px),
+    linear-gradient(90deg, #c8102e, #fff0dc);
+}
+.scene-shell {
+  background: radial-gradient(circle at 50% 46%, rgba(200,16,46,.2), transparent 30%),
+    linear-gradient(180deg, #4a0810, #2a0408);
+  border-color: rgba(255,240,220,.22);
+}
+.craft-card::before { background: linear-gradient(90deg, #c8102e, #ff5a4e); }
+.craft-create::before { background: linear-gradient(90deg, #fff0dc, #e8c9a0); }
+.craft-create {
+  background: linear-gradient(160deg, rgba(255,240,220,.11), rgba(121,11,19,.16) 55%, rgba(255,240,220,.06));
+  border-color: rgba(255,240,220,.18);
+}
+.clip-a { background: linear-gradient(135deg, #a50e1c, #790b13); }
+.clip-b { background: linear-gradient(135deg, #c8102e, #a50e1c); }
+.clip-c { background: linear-gradient(135deg, #fff0dc, #e8c9a0); }
+.orbit-ring-code { border-color: rgba(255,90,78,.45); }
+.orbit-ring-creative { border-color: rgba(255,240,220,.4); }
+.nav-links a.active, .nav-links a:hover { background: rgba(200,16,46,.28); color: #fff0dc; }
+.skill-card:hover, .activity-card:hover, .craft-card:hover { border-color: rgba(255,240,220,.4); }
+.code-float, .online-float { background: linear-gradient(160deg, rgba(255,240,220,.12), rgba(121,11,19,.2)); }
+.creative-duration { border-color: rgba(255,240,220,.45); color: #fff0dc; }
+@media (max-width: 700px) { body { background-attachment: scroll; } }
