@@ -2433,3 +2433,9 @@ html[data-theme="light"] body, body {
 @media (min-width: 901px) {
   .scene-shell { height: clamp(380px, 34vw, 460px); }
 }
+
+/* Tighten dead space under scroll hint */
+.scroll-hint { margin-top: 34px; }
+.hero { padding-bottom: 8px; }
+.section-pad { padding-top: 72px; padding-bottom: 72px; }
+@media (max-width: 800px) { .section-pad { padding-top: 56px; padding-bottom: 56px; } }
