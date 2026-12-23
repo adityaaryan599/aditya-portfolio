@@ -475,15 +475,15 @@ export default function CreativeStudio() {
       <div className="documentary-section">
         <div className="documentary-header">
           <div>
-            <div className="documentary-kicker">FEATURED WORK · 08</div>
+            <div className="documentary-kicker">FEATURED WORKS · 08</div>
             <h3>
-              A story worth <span>remembering.</span>
+              Stories worth <span>remembering.</span>
             </h3>
             <p>{documentary.description}</p>
           </div>
           <div className="documentary-duration">
-            <strong>13:00</strong>
-            <span>FULL DOCUMENTARY</span>
+            <strong>03</strong>
+            <span>FEATURED FILMS</span>
           </div>
         </div>
 
