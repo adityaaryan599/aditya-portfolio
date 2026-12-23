@@ -560,6 +560,39 @@ export default function CreativeStudio() {
         </div>
       </div>
 
+      <div className="youtube-grid">
+        {[
+          {
+            id: 'T5uKIdIxwEg',
+            title: 'Campus Tour || GEC Khagaria || BEU Patna || DSTTE Bihar',
+            label: 'DOCUMENTARY · YOUTUBE',
+          },
+          {
+            id: '03UKl9Tx-Fs',
+            title:
+              'Introducing TRIKSHA - Photography and Social Media Club - GEC Khagaria (BEU-Patna)',
+            label: 'CLUB FILM · YOUTUBE',
+          },
+        ].map((video) => (
+          <article className="youtube-card" key={video.id}>
+            <div className="youtube-frame">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+                title={video.title}
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+              />
+            </div>
+            <div className="youtube-meta">
+              <span>{video.label}</span>
+              <h4>{video.title}</h4>
+            </div>
+          </article>
+        ))}
+      </div>
+
       <div className="creative-lower-grid">
         <div className="creative-club glass-card">
           <div className="creative-club-icon">
