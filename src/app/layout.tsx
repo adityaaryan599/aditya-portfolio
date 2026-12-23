@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { IBM_Plex_Mono, Inter, Space_Grotesk } from 'next/font/google';
+import { Anton, IBM_Plex_Mono, Inter } from 'next/font/google';
 import { siteConfig } from '@/data/site';
 import { getSiteUrl } from '@/lib/site-url';
 import './globals.css';
@@ -10,7 +10,8 @@ const inter = Inter({
   display: 'swap',
 });
 
-const display = Space_Grotesk({
+const display = Anton({
+  weight: '400',
   subsets: ['latin'],
   variable: '--font-display',
   display: 'swap',
