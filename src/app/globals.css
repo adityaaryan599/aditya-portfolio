@@ -2315,3 +2315,12 @@ html[data-theme="light"] body, body {
   background: linear-gradient(180deg, rgba(255,252,246,.96), rgba(255,244,228,.98));
   border: 1px solid rgba(121,11,19,.16); color: #3d060c;
 }
+
+/* Hero fits first screen: universe fully visible on arrival */
+.hero { min-height: 100svh; padding-top: 108px; padding-bottom: 32px; align-items: center; }
+.hero-visual { min-height: 0; }
+.scene-shell { width: min(560px, 100%, 72svh); }
+@media (max-width: 900px) {
+  .hero { padding-top: 96px; }
+  .scene-shell { width: min(440px, 100%); }
+}
