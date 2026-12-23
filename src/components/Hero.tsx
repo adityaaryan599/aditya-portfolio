@@ -13,6 +13,8 @@ export default function Hero() {
   const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 0.25], [0, -55]);
+  const heroScale = useTransform(scrollYProgress, [0, 0.25], [1, 0.94]);
+  const heroOpacity = useTransform(scrollYProgress, [0, 0.25], [1, 0.55]);
 
   return (
     <section id="home" className="hero section-shell">
@@ -81,7 +83,7 @@ export default function Hero() {
 
       <motion.div
         className="hero-visual"
-        style={reduceMotion ? undefined : { y: heroY }}
+        style={reduceMotion ? undefined : { y: heroY, scale: heroScale, opacity: heroOpacity }}
       >
         <UniverseScene />
         <div className="code-float glass-card" aria-hidden="true">
