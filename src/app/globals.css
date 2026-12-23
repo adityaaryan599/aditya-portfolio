@@ -2447,3 +2447,23 @@ html[data-theme="light"] body, body {
 @media (max-width: 520px) {
   .online-float { left: 4%; bottom: 4%; padding: 10px 13px; width: auto; }
 }
+
+/* Real logo badges + scroll reveal polish */
+.badge-logo { width: 72%; height: 72%; display: block; }
+.badge-py .orbit-badge-inner { background: #fff; }
+.badge-java .orbit-badge-inner { background: #fff; }
+.badge-davinci .orbit-badge-inner { background: #14161c; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .glass-card, .skill-card, .activity-card, .project-card {
+      animation: card-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+    @keyframes card-rise {
+      from { opacity: .25; transform: translateY(26px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+}
+.badge-py .badge-logo, .badge-java .badge-logo { width: 88%; height: 88%; }
