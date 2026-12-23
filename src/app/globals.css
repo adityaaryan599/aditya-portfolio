@@ -2028,3 +2028,10 @@ a { color: #790b13; }
 .project-content h3, .craft-card h3 {
   color: #790b13;
 }
+
+/* Card headings stay black */
+.project-content h3, .craft-card h3, .skill-card h3, .activity-card h3,
+.education-item h3, .journey-grid h3, .creative-card h3, .reel-card h3,
+.markdown-card h3, .contact-form h3 {
+  color: #1a0a0c;
+}
