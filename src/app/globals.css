@@ -2061,3 +2061,20 @@ a { color: #790b13; }
   color: #eef4ff; border-color: rgba(77,124,254,.3);
 }
 .code-float small, .online-float small { color: #8a97ad; }
+
+/* Hero accent band fix + force ivory ground */
+html[data-theme="light"] body, body {
+  background:
+    radial-gradient(1000px 600px at 82% -4%, rgba(121,11,19,.10), transparent 62%),
+    radial-gradient(760px 520px at 8% 32%, rgba(200,16,46,.06), transparent 64%),
+    linear-gradient(180deg, #fff6e6 0%, #fff0dc 45%, #f7e3c8 100%);
+  background-attachment: fixed;
+}
+.hero h1 { line-height: 1.12; }
+.hero h1 .gradient-text {
+  display: inline-block;
+  line-height: 1.12;
+  padding: .06em .2em .1em;
+  margin-top: .08em;
+}
+@media (max-width: 700px) { html[data-theme="light"] body, body { background-attachment: scroll; } }
