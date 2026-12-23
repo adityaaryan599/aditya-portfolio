@@ -1,4 +1,5 @@
 import { Aperture, Code2 } from 'lucide-react';
+import ApertureFigure from './ApertureFigure';
 
 export default function Craft() {
   return (
@@ -44,12 +45,7 @@ export default function Craft() {
             documentary — finding the frame, then finding the feeling in
             the edit.
           </p>
-          <div className="craft-timeline" aria-hidden="true">
-            <span className="craft-clip clip-a" />
-            <span className="craft-clip clip-b" />
-            <span className="craft-clip clip-c" />
-            <span className="craft-playhead" />
-          </div>
+          <ApertureFigure />
           <div className="chip-row">
             <span>Videography</span>
             <span>Video editing</span>
