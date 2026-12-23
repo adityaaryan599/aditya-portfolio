@@ -1980,3 +1980,25 @@ h1, h2, h3, .footer-line {
 .nav-links a { text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; font-weight: 700; }
 .brand-name { text-transform: uppercase; letter-spacing: .12em; }
 @media (max-width: 800px) { .hero h1 { font-size: clamp(3.4rem, 15vw, 5rem); } }
+
+/* Heading breathing room + palette discipline pass */
+h1, h2, h3, .footer-line { line-height: 1.04; letter-spacing: .015em; }
+.hero h1 { line-height: 1.02; }
+h3 { line-height: 1.12; }
+.section-head { margin-bottom: 44px; }
+.section-label { color: #a50e1c; }
+.eyebrow { color: #a50e1c; }
+a { color: #790b13; }
+.tok-kw { color: #790b13; } .tok-fn { color: #c8102e; }
+.tok-str { color: #8a5a2b; } .tok-bool { color: #a50e1c; } .tok-punc { color: #7a4a44; }
+.code-window, .code-chip { background: rgba(61,6,12,.92); color: #fff0dc; border-color: rgba(121,11,19,.4); }
+.code-window .tok-kw, .code-chip .tok-kw { color: #ffb3ab; }
+.code-window .tok-fn, .code-chip .tok-fn { color: #fff0dc; }
+.code-window .tok-str, .code-chip .tok-str { color: #e8c9a0; }
+.code-window .tok-bool, .code-chip .tok-bool { color: #ff8a7a; }
+.code-window .tok-punc, .code-chip .tok-punc { color: #d8b8a6; }
+.orbit-badge { box-shadow: 0 10px 26px rgba(121,11,19,.22); }
+.scene-hud { color: #790b13; }
+.rec-dot { background: #c8102e; }
+.creative-card, .reel-card { border-color: rgba(121,11,19,.2); }
+::selection { background: #790b13; color: #fff0dc; }
