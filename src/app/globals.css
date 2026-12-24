@@ -2619,3 +2619,41 @@ html[data-theme="light"] body, body {
 .youtube-meta span { font-family: var(--font-mono), monospace; font-size: .68rem; letter-spacing: .22em; color: #a50e1c; }
 .youtube-meta h4 { margin: 8px 0 0; color: #1a0a0c; font-size: 1.05rem; line-height: 1.35; letter-spacing: .02em; }
 @media (max-width: 800px) { .youtube-grid { grid-template-columns: 1fr; } }
+
+/* Background 1+3: warm projector glow, livelier grain, rotating lens rings */
+:root[data-theme='light'] body {
+  background:
+    radial-gradient(1100px 640px at 88% -6%, rgba(165,14,28,.16), transparent 62%),
+    radial-gradient(860px 560px at -6% 38%, rgba(121,11,19,.11), transparent 64%),
+    radial-gradient(900px 600px at 108% 88%, rgba(200,16,46,.09), transparent 64%),
+    linear-gradient(180deg, #fff6e6 0%, #fff0dc 45%, #f7e3c8 100%);
+  background-attachment: fixed;
+}
+body::after { opacity: .055; }
+.bg-fx { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+main, .footer { position: relative; z-index: 1; }
+.bg-ring {
+  position: absolute; border-radius: 50%;
+  border: 1.5px dashed rgba(121,11,19,.20);
+  animation: bg-ring-spin 90s linear infinite;
+  will-change: transform;
+}
+.bg-ring::before, .bg-ring::after {
+  content: ""; position: absolute; inset: 12%; border-radius: 50%;
+  border: 1px solid rgba(121,11,19,.12);
+}
+.bg-ring::after { inset: 26%; border-style: dashed; border-color: rgba(165,14,28,.16); }
+.bg-ring-a { width: 560px; height: 560px; top: -220px; right: -180px; }
+.bg-ring-b { width: 440px; height: 440px; top: 46%; left: -240px; animation-duration: 120s; animation-direction: reverse; }
+.bg-ring-c { width: 640px; height: 640px; bottom: -320px; right: 6%; animation-duration: 150s; }
+@keyframes bg-ring-spin { to { transform: rotate(360deg); } }
+@media (max-width: 700px) {
+  body::after { opacity: .045; }
+  .bg-ring-b { display: none; }
+  .bg-ring-a { width: 380px; height: 380px; top: -160px; right: -150px; }
+  .bg-ring-c { width: 420px; height: 420px; bottom: -220px; }
+  .bg-ring { border-color: rgba(121,11,19,.15); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bg-ring { animation: none; }
+}
