@@ -39,7 +39,7 @@ export default function About() {
       <div className="identity-strip">
         <div className="portrait-wrap">
           <Image
-            src="/images/aditya-suit.jpg"
+            src="/images/aditya-suit-hq.jpg"
             alt="Aditya Prasad in a suit, standing by greenery"
             width={1000}
             height={563}
