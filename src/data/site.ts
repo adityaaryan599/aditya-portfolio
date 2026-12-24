@@ -51,13 +51,13 @@ export const projects: Project[] = [
   {
     slug: 'skillsync-frontend',
     title: 'SkillSync Frontend',
-    meta: 'PROJECT · FRONTEND',
+    meta: 'PROJECT · SIH IDEA',
     fileLabel: 'Repository-name-skillsync-frontend',
     tag: '01 / frontend · javascript',
     visualLabel: 'FRONTEND',
     visualTitle: 'SkillSync',
     description:
-      'A JavaScript frontend project exploring how a skills-focused product interface can be structured and built for the web.',
+      'Our Smart India Hackathon project idea — a career growth platform frontend exploring how a skills-focused product can be structured and built for the web.',
     highlights: [
       'Frontend built with JavaScript',
       'Project code maintained on GitHub',
@@ -65,7 +65,7 @@ export const projects: Project[] = [
     tech: ['JavaScript', 'Frontend'],
     githubUrl:
       'https://github.com/adityaaryan599/Repository-name-skillsync-frontend',
-    liveUrl: null,
+    liveUrl: 'https://skillsync-ochre.vercel.app',
   },
   {
     slug: 'ai-website-competition-2026',
