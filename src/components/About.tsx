@@ -43,7 +43,8 @@ export default function About() {
             alt="Aditya Prasad in a suit, standing by greenery"
             width={1000}
             height={563}
-            sizes="96px"
+            sizes="288px"
+            quality={95}
           />
         </div>
         <div className="identity-name">
