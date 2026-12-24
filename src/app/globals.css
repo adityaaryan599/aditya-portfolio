@@ -2758,3 +2758,65 @@ main, .footer { position: relative; z-index: 1; }
   .contact-portrait { max-width: 100%; }
   .contact-portrait-frame { aspect-ratio: 4 / 3; }
 }
+
+/* Contact: tilted photo card beside the headline */
+.contact-head-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 252px;
+  gap: 26px;
+  align-items: start;
+}
+.contact-grid .contact-head-row h2 {
+  font-size: clamp(2.7rem, 4.05vw, 4rem);
+  line-height: .96;
+}
+.contact-head-copy .lede { margin-top: 24px; }
+.contact-grid .contact-portrait {
+  position: relative;
+  z-index: 2;
+  width: 252px;
+  max-width: none;
+  margin: 8px 0 0;
+  padding: 8px 8px 8px;
+  border-radius: 20px;
+  border: 1px solid rgba(121,11,19,.22);
+  background: #fff8ec;
+  box-shadow: 0 28px 56px rgba(121,11,19,.24), 0 6px 16px rgba(61,6,12,.14);
+  transform: rotate(-2.5deg) translateX(14px);
+  transition: transform .45s cubic-bezier(.22,1,.36,1), box-shadow .45s ease;
+}
+.contact-grid .contact-portrait:hover {
+  transform: rotate(0deg) translate(14px, -6px) scale(1.02);
+  box-shadow: 0 36px 68px rgba(121,11,19,.28), 0 8px 20px rgba(61,6,12,.16);
+}
+.contact-grid .contact-portrait-frame {
+  aspect-ratio: 4 / 3.55;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.contact-grid .contact-portrait figcaption {
+  margin-top: 8px;
+  border-radius: 12px;
+  background: #790b13;
+  padding: 10px 14px;
+}
+@media (max-width: 1100px) {
+  .contact-head-row { grid-template-columns: minmax(0, 1fr) 300px; gap: 34px; }
+  .contact-grid .contact-head-row h2 { font-size: clamp(3rem, 6vw, 4.6rem); }
+  .contact-grid .contact-portrait { width: 300px; transform: rotate(-2.5deg); }
+  .contact-grid .contact-portrait:hover { transform: rotate(0deg) translateY(-6px) scale(1.02); }
+}
+@media (max-width: 700px) {
+  .contact-head-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .contact-grid .contact-head-row h2 { font-size: clamp(2.9rem, 13vw, 3.6rem); }
+  .contact-grid .contact-portrait {
+    width: min(330px, 88%);
+    margin: 26px auto 4px;
+    transform: rotate(-2deg);
+  }
+  .contact-grid .contact-portrait:hover { transform: rotate(0deg) translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contact-grid .contact-portrait { transition: none; }
+  .contact-grid .contact-portrait:hover { transform: rotate(-2.5deg) translateX(14px); }
+}
