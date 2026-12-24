@@ -2720,3 +2720,74 @@ main, .footer { position: relative; z-index: 1; }
   width: 100%; height: 100%; object-fit: cover; object-position: 44% 24%;
   border-radius: 50%; border: 2px solid rgba(255,250,240,.95); display: block;
 }
+
+/* Hero v3: photo is section background, universe back to full panel */
+.hero { position: relative; isolation: isolate; }
+.hero-section-bg {
+  position: absolute; inset: -40px -6vw 0; z-index: -1;
+  overflow: hidden; pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 99%);
+  mask-image: linear-gradient(180deg, #000 72%, transparent 99%);
+}
+.hero-section-bg img {
+  object-fit: cover; object-position: 88% 6%;
+  filter: saturate(1.06) contrast(1.03);
+}
+.hero-section-bg::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(255,243,224,.97) 0%, rgba(255,240,220,.94) 38%, rgba(255,240,220,.55) 58%, rgba(255,240,220,.08) 82%),
+    linear-gradient(180deg, rgba(255,240,220,.35) 0%, transparent 26%, transparent 62%, rgba(255,240,220,.75) 100%);
+}
+.hero-visual {
+  position: relative; display: flex; align-items: flex-start;
+  min-height: 0; border-radius: 0; box-shadow: none;
+  height: fit-content;
+}
+@media (min-width: 901px) {
+  .hero-visual { margin-top: 80px; }
+  .scene-shell { width: 100%; height: clamp(380px, 34vw, 460px); aspect-ratio: auto; }
+}
+@media (max-width: 900px) {
+  .hero-section-bg { inset: -24px -20px 0; }
+  .hero-section-bg img { object-position: 82% 0%; }
+  .hero-section-bg::after {
+    background:
+      linear-gradient(180deg, rgba(255,243,224,.88) 0%, rgba(255,240,220,.72) 42%, rgba(255,240,220,.35) 68%, rgba(255,240,220,.85) 100%);
+  }
+  .hero-visual { min-height: 0; margin-top: 8px; }
+  .scene-shell { width: 100%; height: clamp(340px, 92vw, 440px); }
+}
+
+/* Hero v3 tune: face visible below universe panel, flags above */
+.hero-section-bg img { object-position: 85% 0%; }
+.hero-section-bg::after {
+  background:
+    linear-gradient(90deg, rgba(255,243,224,.97) 0%, rgba(255,240,220,.94) 38%, rgba(255,240,220,.45) 58%, rgba(255,240,220,.05) 82%),
+    linear-gradient(180deg, rgba(255,240,220,.30) 0%, transparent 24%, transparent 70%, rgba(255,240,220,.38) 100%);
+}
+@media (max-width: 900px) {
+  .hero-section-bg::after {
+    background: linear-gradient(180deg, rgba(255,243,224,.93) 0%, rgba(255,240,220,.85) 45%, rgba(255,240,220,.55) 72%, rgba(255,240,220,.88) 100%);
+  }
+}
+
+/* Hero v3 tune 2: face peeks in gap between headline and universe */
+@media (min-width: 901px) {
+  .hero-section-bg img { transform: translate(-11%, -34%) scale(1.07); }
+}
+@media (max-width: 900px) {
+  .hero-section-bg img { object-position: 68% 0%; }
+  .hero-section-bg::after {
+    background: linear-gradient(180deg, rgba(255,243,224,.90) 0%, rgba(255,240,220,.76) 45%, rgba(255,240,220,.48) 72%, rgba(255,240,220,.86) 100%);
+  }
+}
+
+@media (min-width: 901px) {
+  .hero-section-bg img { transform: translate(-11%, -27%) scale(1.07); }
+  .hero-section-bg::after {
+    background:
+      linear-gradient(90deg, rgba(255,243,224,.97) 0%, rgba(255,240,220,.90) 36%, rgba(255,240,220,.28) 56%, rgba(255,240,220,.04) 80%),
+      linear-gradient(180deg, rgba(255,240,220,.28) 0%, transparent 24%, transparent 72%, rgba(255,240,220,.40) 100%);
+  }
+}
