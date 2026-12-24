@@ -8,6 +8,7 @@ import {
   Linkedin,
   Mail,
 } from 'lucide-react';
+import Image from 'next/image';
 import SectionLabel from '@/components/SectionLabel';
 import { siteConfig } from '@/data/site';
 
@@ -80,6 +81,21 @@ export default function Contact() {
             Have an idea, project, or opportunity? My inbox is open for
             thoughtful conversations and ambitious beginnings.
           </p>
+          <figure className="contact-portrait">
+            <div className="contact-portrait-frame">
+              <Image
+                src="/images/aditya-hero.jpg"
+                alt="Aditya Prasad standing by prayer flags in the hills"
+                fill
+                sizes="(max-width: 900px) 100vw, 430px"
+                quality={90}
+              />
+            </div>
+            <figcaption>
+              <span>● Aditya Prasad</span>
+              <span>REC</span>
+            </figcaption>
+          </figure>
           <div className="social-grid">
             <a
               href={siteConfig.socials.linkedin}
