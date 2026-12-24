@@ -1,7 +1,6 @@
 'use client';
 
 import dynamic from 'next/dynamic';
-import Image from 'next/image';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { siteConfig } from '@/data/site';
@@ -19,16 +18,6 @@ export default function Hero() {
 
   return (
     <section id="home" className="hero section-shell">
-      <div className="hero-section-bg" aria-hidden="true">
-        <Image
-          src="/images/aditya-hero.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          quality={90}
-        />
-      </div>
       <div className="hero-copy">
         <motion.div
           initial={reduceMotion ? false : { opacity: 0, y: 12 }}
