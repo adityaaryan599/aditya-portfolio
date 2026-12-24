@@ -1,6 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
+import Image from 'next/image';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { siteConfig } from '@/data/site';
@@ -85,6 +86,20 @@ export default function Hero() {
         className="hero-visual"
         style={reduceMotion ? undefined : { y: heroY, scale: heroScale, opacity: heroOpacity }}
       >
+        <figure className="hero-portrait">
+          <Image
+            src="/images/aditya-hero.jpg"
+            alt="Aditya Prasad standing by prayer flags in the hills"
+            width={900}
+            height={1125}
+            priority
+            sizes="(max-width: 900px) 100vw, 320px"
+          />
+          <figcaption>
+            <span className="dot" aria-hidden="true" /> ADITYA PRASAD · REC
+          </figcaption>
+        </figure>
+        <div className="universe-wrap">
         <UniverseScene />
         <div className="code-float glass-card" aria-hidden="true">
           <span>
@@ -101,6 +116,7 @@ export default function Hero() {
           <span className="dot green" />
           SYSTEM ONLINE
           <small>learning_mode: active</small>
+        </div>
         </div>
       </motion.div>
     </section>
