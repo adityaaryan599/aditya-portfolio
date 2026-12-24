@@ -39,11 +39,11 @@ export default function About() {
       <div className="identity-strip">
         <div className="portrait-wrap">
           <Image
-            src={siteConfig.profileImage}
-            alt="Aditya Prasad"
-            width={172}
-            height={172}
-            sizes="86px"
+            src="/images/aditya-suit.jpg"
+            alt="Aditya Prasad in a suit, standing by greenery"
+            width={1000}
+            height={563}
+            sizes="(max-width: 700px) 100vw, 320px"
           />
         </div>
         <div className="identity-name">
