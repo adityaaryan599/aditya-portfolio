@@ -1,5 +1,7 @@
 'use client';
 
+import Image from 'next/image';
+
 import {
   KeyboardEvent,
   useCallback,
@@ -591,6 +593,29 @@ export default function CreativeStudio() {
             </div>
           </article>
         ))}
+      </div>
+
+      <div className="photo-strip">
+        <figure>
+          <Image
+            src="/images/aditya-flags-wide.jpg"
+            alt="Aditya Prasad leaning on a railing under colourful prayer flags"
+            width={1100}
+            height={825}
+            sizes="(max-width: 800px) 100vw, 560px"
+          />
+          <figcaption>BEHIND THE FRAMES · 01</figcaption>
+        </figure>
+        <figure>
+          <Image
+            src="/images/aditya-flags-profile.jpg"
+            alt="Aditya Prasad looking over green hills and prayer flags"
+            width={1100}
+            height={618}
+            sizes="(max-width: 800px) 100vw, 560px"
+          />
+          <figcaption>BEHIND THE FRAMES · 02</figcaption>
+        </figure>
       </div>
 
       <div className="creative-lower-grid">
