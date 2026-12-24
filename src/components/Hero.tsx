@@ -19,6 +19,16 @@ export default function Hero() {
 
   return (
     <section id="home" className="hero section-shell">
+      <div className="hero-section-bg" aria-hidden="true">
+        <Image
+          src="/images/aditya-hero.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          quality={90}
+        />
+      </div>
       <div className="hero-copy">
         <motion.div
           initial={reduceMotion ? false : { opacity: 0, y: 12 }}
@@ -86,19 +96,6 @@ export default function Hero() {
         className="hero-visual"
         style={reduceMotion ? undefined : { y: heroY, scale: heroScale, opacity: heroOpacity }}
       >
-        <div className="hero-bg-photo" aria-hidden="true">
-          <Image
-            src="/images/aditya-hero.jpg"
-            alt=""
-            fill
-            priority
-            sizes="(max-width: 900px) 100vw, 640px"
-          />
-          <span className="hero-bg-caption">
-            <span className="dot" /> ADITYA PRASAD · REC
-          </span>
-        </div>
-        <div className="universe-wrap">
         <UniverseScene />
         <div className="code-float glass-card" aria-hidden="true">
           <span>
@@ -115,7 +112,6 @@ export default function Hero() {
           <span className="dot green" />
           SYSTEM ONLINE
           <small>learning_mode: active</small>
-        </div>
         </div>
       </motion.div>
     </section>
