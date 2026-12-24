@@ -52,7 +52,7 @@ export default function ResumePage() {
             Interested in programming, web development and exploring how AI
             can solve real-world problems. Also active in photography,
             videography, video editing and content creation through the
-            college Photography &amp; Videography Club. Open to internships
+            college TRIKSHA — Photography &amp; Social Media Club. Open to internships
             and collaborations.
           </p>
         </section>
@@ -106,7 +106,7 @@ export default function ResumePage() {
         <section>
           <h2>Creative work</h2>
           <p>
-            Photography &amp; Videography Club — event coverage, reels,
+            TRIKSHA — Photography &amp; Social Media Club — event coverage, reels,
             documentary and campus storytelling.
           </p>
           <p>
