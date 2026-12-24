@@ -87,29 +87,11 @@ export const projects: Project[] = [
     liveUrl: 'https://ai-website-competition-2026.vercel.app',
   },
   {
-    slug: 'pollution-control-awareness',
-    title: 'Pollution Control Awareness Website',
-    meta: 'PROJECT · SOCIAL IMPACT',
-    fileLabel: 'pollution-control.html',
-    tag: '03 / awareness · web',
-    visualLabel: 'SOCIAL IMPACT',
-    visualTitle: 'Pollution Control',
-    description:
-      'A web-based project created to spread awareness about pollution control, environmental protection, and sustainable practices.',
-    highlights: [
-      'Awareness-focused web pages',
-      'Built with HTML and CSS',
-    ],
-    tech: ['HTML', 'CSS', 'Social impact'],
-    githubUrl: null,
-    liveUrl: null,
-  },
-  {
     slug: 'aditya-portfolio',
     title: 'Aditya Prasad — Digital Universe Portfolio',
     meta: 'PROJECT · PORTFOLIO',
     fileLabel: 'aditya-portfolio',
-    tag: '04 / next.js · creative',
+    tag: '03 / next.js · creative',
     visualLabel: 'PORTFOLIO',
     visualTitle: 'Digital Universe',
     description:
@@ -121,7 +103,7 @@ export const projects: Project[] = [
     ],
     tech: ['Next.js', 'TypeScript', 'Three.js', 'Framer Motion'],
     githubUrl: 'https://github.com/adityaaryan599/aditya-portfolio',
-    liveUrl: null,
+    liveUrl: 'https://adityaaryan599.vercel.app',
   },
 ];
 
