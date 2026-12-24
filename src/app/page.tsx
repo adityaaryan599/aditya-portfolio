@@ -14,6 +14,11 @@ import Reveal from '@/components/Reveal';
 export default function Home() {
   return (
     <>
+      <div className="bg-fx" aria-hidden="true">
+        <span className="bg-ring bg-ring-a" />
+        <span className="bg-ring bg-ring-b" />
+        <span className="bg-ring bg-ring-c" />
+      </div>
       <Nav />
       <main>
         <Hero />
