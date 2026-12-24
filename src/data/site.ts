@@ -84,7 +84,7 @@ export const projects: Project[] = [
     tech: ['JavaScript', 'Vite', 'Web'],
     githubUrl:
       'https://github.com/adityaaryan599/ai-website-competition-2026',
-    liveUrl: null,
+    liveUrl: 'https://ai-website-competition-2026.vercel.app',
   },
   {
     slug: 'pollution-control-awareness',
