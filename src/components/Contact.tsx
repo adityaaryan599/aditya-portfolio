@@ -75,27 +75,31 @@ export default function Contact() {
     >
       <SectionLabel index="10" text="let’s connect" />
       <div className="contact-grid">
-        <div>
-          <h2>Let’s make something meaningful.</h2>
-          <p className="lede">
-            Have an idea, project, or opportunity? My inbox is open for
-            thoughtful conversations and ambitious beginnings.
-          </p>
-          <figure className="contact-portrait">
-            <div className="contact-portrait-frame">
-              <Image
-                src="/images/aditya-hero.jpg"
-                alt="Aditya Prasad standing by prayer flags in the hills"
-                fill
-                sizes="(max-width: 900px) 100vw, 430px"
-                quality={90}
-              />
+        <div className="contact-intro">
+          <div className="contact-head-row">
+            <div className="contact-head-copy">
+              <h2>Let’s make something meaningful.</h2>
+              <p className="lede">
+                Have an idea, project, or opportunity? My inbox is open for
+                thoughtful conversations and ambitious beginnings.
+              </p>
             </div>
-            <figcaption>
-              <span>● Aditya Prasad</span>
-              <span>REC</span>
-            </figcaption>
-          </figure>
+            <figure className="contact-portrait">
+              <div className="contact-portrait-frame">
+                <Image
+                  src="/images/aditya-hero.jpg"
+                  alt="Aditya Prasad standing by prayer flags in the hills"
+                  fill
+                  sizes="(max-width: 700px) 88vw, (max-width: 1100px) 300px, 252px"
+                  quality={90}
+                />
+              </div>
+              <figcaption>
+                <span>● Aditya Prasad</span>
+                <span>REC</span>
+              </figcaption>
+            </figure>
+          </div>
           <div className="social-grid">
             <a
               href={siteConfig.socials.linkedin}
