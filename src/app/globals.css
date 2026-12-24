@@ -2657,3 +2657,19 @@ main, .footer { position: relative; z-index: 1; }
 @media (prefers-reduced-motion: reduce) {
   .bg-ring { animation: none; }
 }
+
+/* Trial: faded portrait in hero background (remove this block + .bg-photo span to revert) */
+.bg-photo {
+  position: absolute; top: 30px; left: -120px;
+  width: 560px; height: 680px;
+  background: url('/aditya.png') center top / cover no-repeat;
+  opacity: .10;
+  filter: sepia(.55) saturate(.75) contrast(1.02) brightness(1.06);
+  mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(72% 68% at 50% 42%, #000 30%, transparent 78%);
+  mask-image: radial-gradient(72% 68% at 50% 42%, #000 30%, transparent 78%);
+  pointer-events: none;
+}
+@media (max-width: 900px) {
+  .bg-photo { width: 380px; height: 470px; top: 90px; right: -140px; opacity: .08; }
+}
