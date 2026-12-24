@@ -89,36 +89,22 @@ export default function OpenGraphImage() {
         </div>
         <div
           style={{
-            width: 300,
-            height: 380,
+            width: 330,
+            height: 470,
             borderRadius: 28,
             display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            background:
-              'radial-gradient(circle at 50% 46%, rgba(77,124,254,0.35), transparent 55%), linear-gradient(180deg, #0e1626, #070b14)',
-            border: '2px solid rgba(77,124,254,0.45)',
-            color: '#8fb6ff',
-            fontSize: 26,
-            letterSpacing: 4,
+            overflow: 'hidden',
+            border: '3px solid rgba(121,11,19,0.35)',
+            boxShadow: '0 24px 54px rgba(121,11,19,0.25)',
           }}
         >
-          <div
-            style={{
-              width: 150,
-              height: 150,
-              borderRadius: '50%',
-              border: '2px dashed rgba(143,182,255,0.7)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: '#ffb454',
-              fontSize: 22,
-              letterSpacing: 2,
-            }}
-          >
-            REC ●
-          </div>
+          <img
+            src="https://adityaaryan599.vercel.app/images/aditya-hero.jpg"
+            alt=""
+            width={330}
+            height={470}
+            style={{ objectFit: 'cover', objectPosition: 'center 16%' }}
+          />
         </div>
       </div>
     ),
