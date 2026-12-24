@@ -86,19 +86,18 @@ export default function Hero() {
         className="hero-visual"
         style={reduceMotion ? undefined : { y: heroY, scale: heroScale, opacity: heroOpacity }}
       >
-        <figure className="hero-portrait">
+        <div className="hero-bg-photo" aria-hidden="true">
           <Image
             src="/images/aditya-hero.jpg"
-            alt="Aditya Prasad standing by prayer flags in the hills"
-            width={900}
-            height={1125}
+            alt=""
+            fill
             priority
-            sizes="(max-width: 900px) 100vw, 320px"
+            sizes="(max-width: 900px) 100vw, 640px"
           />
-          <figcaption>
-            <span className="dot" aria-hidden="true" /> ADITYA PRASAD · REC
-          </figcaption>
-        </figure>
+          <span className="hero-bg-caption">
+            <span className="dot" /> ADITYA PRASAD · REC
+          </span>
+        </div>
         <div className="universe-wrap">
         <UniverseScene />
         <div className="code-float glass-card" aria-hidden="true">
