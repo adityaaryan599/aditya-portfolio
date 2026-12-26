@@ -10,6 +10,7 @@ import Projects from '@/components/Projects';
 import Skills from '@/components/Skills';
 import Timecode from '@/components/Timecode';
 import Reveal from '@/components/Reveal';
+import GsapScroll from '@/components/GsapScroll';
 
 export default function Home() {
   return (
@@ -32,6 +33,7 @@ export default function Home() {
       </main>
       <Footer />
       <Timecode />
+      <GsapScroll />
     </>
   );
 }
